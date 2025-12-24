@@ -10,7 +10,28 @@ import { HeroSection } from '@/components/hero-section';
 import { DealCard } from '@/components/deal-card';
 import { Button } from '@/components/ui/button';
 import { getFeaturedDeals, destinations } from '@/data/mock-data';
-import { ArrowRight, MapPin, Star, Users, Globe, CheckCircle } from 'lucide-react';
+import {
+  ArrowRight,
+  MapPin,
+  Star,
+  Users,
+  Globe,
+  CheckCircle,
+  Search,
+  Calendar,
+  Plane,
+  Heart,
+  Wine,
+  Mountain,
+  Umbrella,
+  Camera,
+  Palmtree,
+  Castle,
+  Ship,
+  Lightbulb,
+  Clock,
+  Shield
+} from 'lucide-react';
 
 export default function Home() {
   const featuredDeals = getFeaturedDeals();
@@ -143,8 +164,73 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Popular Destinations Section */}
+      {/* How It Works Section */}
       <section className="py-20">
+        <div className="container mx-auto px-4">
+          <div className="mb-12 text-center">
+            <h2 className="mb-4 text-4xl font-bold text-foreground">How It Works</h2>
+            <p className="mx-auto max-w-2xl text-lg text-muted-foreground">
+              Planning your European getaway is easier than ever
+            </p>
+          </div>
+
+          <div className="grid gap-8 md:grid-cols-3">
+            {/* Step 1 */}
+            <div className="relative">
+              <div className="mb-6 flex justify-center">
+                <div className="flex h-20 w-20 items-center justify-center rounded-full bg-primary text-primary-foreground">
+                  <Search className="h-10 w-10" />
+                </div>
+              </div>
+              <div className="text-center">
+                <h3 className="mb-3 text-2xl font-bold text-foreground">1. Browse & Discover</h3>
+                <p className="text-muted-foreground">
+                  Explore our curated collection of European destinations and exclusive travel packages tailored to your
+                  preferences.
+                </p>
+              </div>
+              {/* Connector Line */}
+              <div className="absolute top-10 left-1/2 hidden h-0.5 w-full bg-gradient-to-r from-primary to-secondary md:block" />
+            </div>
+
+            {/* Step 2 */}
+            <div className="relative">
+              <div className="mb-6 flex justify-center">
+                <div className="flex h-20 w-20 items-center justify-center rounded-full bg-secondary text-secondary-foreground">
+                  <Calendar className="h-10 w-10" />
+                </div>
+              </div>
+              <div className="text-center">
+                <h3 className="mb-3 text-2xl font-bold text-foreground">2. Customize & Book</h3>
+                <p className="text-muted-foreground">
+                  Choose your dates, select add-ons, and book online or speak with our travel experts for personalized
+                  recommendations.
+                </p>
+              </div>
+              {/* Connector Line */}
+              <div className="absolute top-10 left-1/2 hidden h-0.5 w-full bg-gradient-to-r from-secondary to-accent md:block" />
+            </div>
+
+            {/* Step 3 */}
+            <div className="relative">
+              <div className="mb-6 flex justify-center">
+                <div className="flex h-20 w-20 items-center justify-center rounded-full bg-accent text-accent-foreground">
+                  <Plane className="h-10 w-10" />
+                </div>
+              </div>
+              <div className="text-center">
+                <h3 className="mb-3 text-2xl font-bold text-foreground">3. Travel & Enjoy</h3>
+                <p className="text-muted-foreground">
+                  Pack your bags and embark on your European adventure with 24/7 support throughout your journey.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Popular Destinations Section */}
+      <section className="py-20 bg-muted/30">
         <div className="container mx-auto px-4">
           <div className="mb-12 text-center">
             <h2 className="mb-4 text-4xl font-bold text-foreground">Popular European Destinations</h2>
@@ -300,8 +386,126 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Newsletter Section */}
+      {/* Travel Styles Section */}
       <section className="bg-muted/30 py-20">
+        <div className="container mx-auto px-4">
+          <div className="mb-12 text-center">
+            <h2 className="mb-4 text-4xl font-bold text-foreground">Your Travel, Your Style</h2>
+            <p className="mx-auto max-w-2xl text-lg text-muted-foreground">
+              Whether you seek romance, adventure, culture, or relaxation, we have the perfect European experience for you
+            </p>
+          </div>
+
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            {/* Romantic Getaways */}
+            <div className="group cursor-pointer rounded-lg bg-card p-6 text-center shadow-sm transition-all hover:shadow-lg">
+              <div className="mb-4 flex justify-center">
+                <div className="flex h-16 w-16 items-center justify-center rounded-full bg-pink-100 transition-colors group-hover:bg-pink-200">
+                  <Heart className="h-8 w-8 text-pink-600" />
+                </div>
+              </div>
+              <h3 className="mb-2 text-xl font-semibold text-foreground">Romantic Getaways</h3>
+              <p className="text-sm text-muted-foreground">
+                Candlelit dinners, sunset views, and intimate experiences perfect for couples
+              </p>
+            </div>
+
+            {/* Culinary Tours */}
+            <div className="group cursor-pointer rounded-lg bg-card p-6 text-center shadow-sm transition-all hover:shadow-lg">
+              <div className="mb-4 flex justify-center">
+                <div className="flex h-16 w-16 items-center justify-center rounded-full bg-amber-100 transition-colors group-hover:bg-amber-200">
+                  <Wine className="h-8 w-8 text-amber-600" />
+                </div>
+              </div>
+              <h3 className="mb-2 text-xl font-semibold text-foreground">Culinary Tours</h3>
+              <p className="text-sm text-muted-foreground">
+                Wine tastings, cooking classes, and gastronomic adventures across Europe
+              </p>
+            </div>
+
+            {/* Adventure & Nature */}
+            <div className="group cursor-pointer rounded-lg bg-card p-6 text-center shadow-sm transition-all hover:shadow-lg">
+              <div className="mb-4 flex justify-center">
+                <div className="flex h-16 w-16 items-center justify-center rounded-full bg-green-100 transition-colors group-hover:bg-green-200">
+                  <Mountain className="h-8 w-8 text-green-600" />
+                </div>
+              </div>
+              <h3 className="mb-2 text-xl font-semibold text-foreground">Adventure & Nature</h3>
+              <p className="text-sm text-muted-foreground">
+                Hiking, skiing, and outdoor activities in Europe's stunning landscapes
+              </p>
+            </div>
+
+            {/* Beach & Relaxation */}
+            <div className="group cursor-pointer rounded-lg bg-card p-6 text-center shadow-sm transition-all hover:shadow-lg">
+              <div className="mb-4 flex justify-center">
+                <div className="flex h-16 w-16 items-center justify-center rounded-full bg-blue-100 transition-colors group-hover:bg-blue-200">
+                  <Umbrella className="h-8 w-8 text-blue-600" />
+                </div>
+              </div>
+              <h3 className="mb-2 text-xl font-semibold text-foreground">Beach & Relaxation</h3>
+              <p className="text-sm text-muted-foreground">
+                Mediterranean beaches, coastal resorts, and sun-soaked getaways
+              </p>
+            </div>
+
+            {/* Cultural Heritage */}
+            <div className="group cursor-pointer rounded-lg bg-card p-6 text-center shadow-sm transition-all hover:shadow-lg">
+              <div className="mb-4 flex justify-center">
+                <div className="flex h-16 w-16 items-center justify-center rounded-full bg-purple-100 transition-colors group-hover:bg-purple-200">
+                  <Castle className="h-8 w-8 text-purple-600" />
+                </div>
+              </div>
+              <h3 className="mb-2 text-xl font-semibold text-foreground">Cultural Heritage</h3>
+              <p className="text-sm text-muted-foreground">
+                Historic sites, museums, and UNESCO World Heritage landmarks
+              </p>
+            </div>
+
+            {/* Photography Tours */}
+            <div className="group cursor-pointer rounded-lg bg-card p-6 text-center shadow-sm transition-all hover:shadow-lg">
+              <div className="mb-4 flex justify-center">
+                <div className="flex h-16 w-16 items-center justify-center rounded-full bg-slate-100 transition-colors group-hover:bg-slate-200">
+                  <Camera className="h-8 w-8 text-slate-600" />
+                </div>
+              </div>
+              <h3 className="mb-2 text-xl font-semibold text-foreground">Photography Tours</h3>
+              <p className="text-sm text-muted-foreground">
+                Capture stunning landscapes and architecture with expert photography guides
+              </p>
+            </div>
+
+            {/* Island Hopping */}
+            <div className="group cursor-pointer rounded-lg bg-card p-6 text-center shadow-sm transition-all hover:shadow-lg">
+              <div className="mb-4 flex justify-center">
+                <div className="flex h-16 w-16 items-center justify-center rounded-full bg-teal-100 transition-colors group-hover:bg-teal-200">
+                  <Palmtree className="h-8 w-8 text-teal-600" />
+                </div>
+              </div>
+              <h3 className="mb-2 text-xl font-semibold text-foreground">Island Hopping</h3>
+              <p className="text-sm text-muted-foreground">
+                Explore Greek islands, Mediterranean paradises, and coastal wonders
+              </p>
+            </div>
+
+            {/* River Cruises */}
+            <div className="group cursor-pointer rounded-lg bg-card p-6 text-center shadow-sm transition-all hover:shadow-lg">
+              <div className="mb-4 flex justify-center">
+                <div className="flex h-16 w-16 items-center justify-center rounded-full bg-cyan-100 transition-colors group-hover:bg-cyan-200">
+                  <Ship className="h-8 w-8 text-cyan-600" />
+                </div>
+              </div>
+              <h3 className="mb-2 text-xl font-semibold text-foreground">River Cruises</h3>
+              <p className="text-sm text-muted-foreground">
+                Scenic cruises along the Danube, Rhine, and other iconic European rivers
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Newsletter Section */}
+      <section className="py-20">
         <div className="container mx-auto px-4">
           <div className="mx-auto max-w-3xl text-center">
             <h2 className="mb-4 text-4xl font-bold text-foreground">Get Exclusive Travel Deals</h2>
@@ -337,6 +541,125 @@ export default function Home() {
                 <span>No spam, unsubscribe anytime</span>
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Travel Tips Section */}
+      <section className="bg-gradient-to-br from-primary/5 via-secondary/5 to-accent/5 py-20">
+        <div className="container mx-auto px-4">
+          <div className="mb-12 text-center">
+            <h2 className="mb-4 text-4xl font-bold text-foreground">Essential Travel Tips</h2>
+            <p className="mx-auto max-w-2xl text-lg text-muted-foreground">
+              Expert advice to make your European journey smooth and memorable
+            </p>
+          </div>
+
+          <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+            {/* Tip 1 */}
+            <div className="rounded-lg border border-border bg-card p-6 shadow-sm">
+              <div className="mb-4 flex items-start gap-3">
+                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-primary/10">
+                  <Clock className="h-5 w-5 text-primary" />
+                </div>
+                <div>
+                  <h3 className="mb-2 text-lg font-semibold text-foreground">Best Time to Visit</h3>
+                  <p className="text-sm text-muted-foreground">
+                    Spring (April-June) and fall (September-October) offer perfect weather and fewer crowds. Summer is
+                    peak season with higher prices.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            {/* Tip 2 */}
+            <div className="rounded-lg border border-border bg-card p-6 shadow-sm">
+              <div className="mb-4 flex items-start gap-3">
+                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-secondary/10">
+                  <Lightbulb className="h-5 w-5 text-secondary" />
+                </div>
+                <div>
+                  <h3 className="mb-2 text-lg font-semibold text-foreground">Visa Requirements</h3>
+                  <p className="text-sm text-muted-foreground">
+                    Most European countries are part of the Schengen Area. Check if you need a visa at least 3 months
+                    before your trip.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            {/* Tip 3 */}
+            <div className="rounded-lg border border-border bg-card p-6 shadow-sm">
+              <div className="mb-4 flex items-start gap-3">
+                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-accent/10">
+                  <Shield className="h-5 w-5 text-accent" />
+                </div>
+                <div>
+                  <h3 className="mb-2 text-lg font-semibold text-foreground">Travel Insurance</h3>
+                  <p className="text-sm text-muted-foreground">
+                    Always get comprehensive travel insurance covering medical emergencies, trip cancellations, and lost
+                    luggage.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            {/* Tip 4 */}
+            <div className="rounded-lg border border-border bg-card p-6 shadow-sm">
+              <div className="mb-4 flex items-start gap-3">
+                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-green-100">
+                  <Globe className="h-5 w-5 text-green-600" />
+                </div>
+                <div>
+                  <h3 className="mb-2 text-lg font-semibold text-foreground">Currency & Payments</h3>
+                  <p className="text-sm text-muted-foreground">
+                    Most of Europe uses the Euro. Notify your bank before traveling and carry some local currency for
+                    small purchases.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            {/* Tip 5 */}
+            <div className="rounded-lg border border-border bg-card p-6 shadow-sm">
+              <div className="mb-4 flex items-start gap-3">
+                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-blue-100">
+                  <MapPin className="h-5 w-5 text-blue-600" />
+                </div>
+                <div>
+                  <h3 className="mb-2 text-lg font-semibold text-foreground">Transportation</h3>
+                  <p className="text-sm text-muted-foreground">
+                    Europe has excellent public transport. Consider a Eurail pass for multi-country trips or rent a car
+                    for rural areas.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            {/* Tip 6 */}
+            <div className="rounded-lg border border-border bg-card p-6 shadow-sm">
+              <div className="mb-4 flex items-start gap-3">
+                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-purple-100">
+                  <Users className="h-5 w-5 text-purple-600" />
+                </div>
+                <div>
+                  <h3 className="mb-2 text-lg font-semibold text-foreground">Local Customs</h3>
+                  <p className="text-sm text-muted-foreground">
+                    Learn basic phrases in the local language, respect dress codes at religious sites, and tip
+                    appropriately (usually 5-10%).
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div className="mt-10 text-center">
+            <Button asChild size="lg" variant="outline">
+              <Link href="/contact">
+                Have Questions? Contact Our Travel Experts
+                <ArrowRight className="ml-2 h-5 w-5" />
+              </Link>
+            </Button>
           </div>
         </div>
       </section>
