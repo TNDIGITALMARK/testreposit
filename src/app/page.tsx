@@ -1,90 +1,162 @@
 /**
  * Home Page
  *
- * Main landing page for the application
+ * Main landing page for Wanderlust Europa
  */
 
 import Link from 'next/link';
+import { HeroSection } from '@/components/hero-section';
+import { DealCard } from '@/components/deal-card';
 import { Button } from '@/components/ui/button';
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
-import { Rocket, Zap, Shield, Code } from 'lucide-react';
+import { getFeaturedDeals } from '@/data/mock-data';
+import { ArrowRight } from 'lucide-react';
 
 export default function Home() {
+  const featuredDeals = getFeaturedDeals();
+
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
-      <section className="container mx-auto flex min-h-screen flex-col items-center justify-center px-4 py-20">
-        <div className="text-center">
-          <h1 className="text-5xl font-bold tracking-tight sm:text-6xl lg:text-7xl">
-            Next.js Boilerplate
-          </h1>
-          <p className="mt-6 text-lg text-muted-foreground sm:text-xl lg:text-2xl">
-            Production-ready starter with TypeScript, Tailwind CSS, and Radix UI
-          </p>
+      <HeroSection />
 
-          <div className="mt-10 flex flex-col gap-4 sm:flex-row sm:justify-center">
-            <Button size="lg" asChild>
-              <Link href="https://nextjs.org/docs" target="_blank">
-                Get Started
-              </Link>
-            </Button>
-            <Button size="lg" variant="outline" asChild>
-              <Link href="https://github.com" target="_blank">
-                View on GitHub
-              </Link>
-            </Button>
-          </div>
+      {/* Featured Deals Section */}
+      <section className="container mx-auto px-4 py-20">
+        {/* Section Header */}
+        <div className="mb-12 text-center">
+          <h2 className="mb-4 text-4xl font-bold text-foreground">Featured Deals</h2>
+          <p className="mx-auto max-w-2xl text-lg text-muted-foreground">
+            Hand-picked exclusive offers to Europe&apos;s most stunning destinations. Limited-time packages with
+            incredible value.
+          </p>
         </div>
 
-        {/* Features Grid */}
-        <div className="mt-20 grid w-full max-w-5xl gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          <Card>
-            <CardHeader>
-              <Rocket className="h-8 w-8 text-primary" />
-              <CardTitle className="mt-4">Fast Setup</CardTitle>
-            </CardHeader>
-            <CardContent>
-              <CardDescription>
-                Clone and start building in minutes with everything pre-configured
-              </CardDescription>
-            </CardContent>
-          </Card>
+        {/* Deals Grid */}
+        <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+          {featuredDeals.map((deal) => (
+            <DealCard key={deal.id} deal={deal} />
+          ))}
+        </div>
 
-          <Card>
-            <CardHeader>
-              <Zap className="h-8 w-8 text-primary" />
-              <CardTitle className="mt-4">Modern Stack</CardTitle>
-            </CardHeader>
-            <CardContent>
-              <CardDescription>
-                Next.js 15, TypeScript, Tailwind CSS, and the latest tools
-              </CardDescription>
-            </CardContent>
-          </Card>
+        {/* View All Deals Button */}
+        <div className="mt-12 text-center">
+          <Button asChild size="lg" variant="outline">
+            <Link href="/deals">
+              View All Deals
+              <ArrowRight className="ml-2 h-5 w-5" />
+            </Link>
+          </Button>
+        </div>
+      </section>
 
-          <Card>
-            <CardHeader>
-              <Shield className="h-8 w-8 text-primary" />
-              <CardTitle className="mt-4">Best Practices</CardTitle>
-            </CardHeader>
-            <CardContent>
-              <CardDescription>
-                Error boundaries, loading states, and production patterns included
-              </CardDescription>
-            </CardContent>
-          </Card>
+      {/* Why Choose Us Section */}
+      <section className="bg-muted/30 py-20">
+        <div className="container mx-auto px-4">
+          <div className="mb-12 text-center">
+            <h2 className="mb-4 text-4xl font-bold text-foreground">Why Choose Wanderlust Europa</h2>
+            <p className="mx-auto max-w-2xl text-lg text-muted-foreground">
+              Your trusted partner for unforgettable European adventures
+            </p>
+          </div>
 
-          <Card>
-            <CardHeader>
-              <Code className="h-8 w-8 text-primary" />
-              <CardTitle className="mt-4">Developer Ready</CardTitle>
-            </CardHeader>
-            <CardContent>
-              <CardDescription>
-                Custom hooks, utilities, and components to accelerate development
-              </CardDescription>
-            </CardContent>
-          </Card>
+          <div className="grid gap-8 md:grid-cols-3">
+            {/* Curated Experiences */}
+            <div className="rounded-lg bg-card p-8 text-center shadow-sm">
+              <div className="mb-4 flex justify-center">
+                <div className="flex h-16 w-16 items-center justify-center rounded-full bg-primary/10">
+                  <svg
+                    className="h-8 w-8 text-primary"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      strokeWidth={2}
+                      d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"
+                    />
+                  </svg>
+                </div>
+              </div>
+              <h3 className="mb-3 text-xl font-semibold text-foreground">Curated Experiences</h3>
+              <p className="text-muted-foreground">
+                Every destination and package is carefully selected to ensure the highest quality and authentic European
+                experiences.
+              </p>
+            </div>
+
+            {/* Best Price Guarantee */}
+            <div className="rounded-lg bg-card p-8 text-center shadow-sm">
+              <div className="mb-4 flex justify-center">
+                <div className="flex h-16 w-16 items-center justify-center rounded-full bg-secondary/10">
+                  <svg
+                    className="h-8 w-8 text-secondary"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      strokeWidth={2}
+                      d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
+                    />
+                  </svg>
+                </div>
+              </div>
+              <h3 className="mb-3 text-xl font-semibold text-foreground">Best Price Guarantee</h3>
+              <p className="text-muted-foreground">
+                We guarantee competitive pricing on all our packages. Find a better deal elsewhere? We&apos;ll match it.
+              </p>
+            </div>
+
+            {/* 24/7 Support */}
+            <div className="rounded-lg bg-card p-8 text-center shadow-sm">
+              <div className="mb-4 flex justify-center">
+                <div className="flex h-16 w-16 items-center justify-center rounded-full bg-accent/20">
+                  <svg
+                    className="h-8 w-8 text-accent"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      strokeWidth={2}
+                      d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z"
+                    />
+                  </svg>
+                </div>
+              </div>
+              <h3 className="mb-3 text-xl font-semibold text-foreground">24/7 Support</h3>
+              <p className="text-muted-foreground">
+                Our travel experts are available around the clock to help you plan, book, and enjoy your perfect European
+                getaway.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* CTA Section */}
+      <section className="py-20">
+        <div className="container mx-auto px-4 text-center">
+          <h2 className="mb-4 text-4xl font-bold text-foreground">Ready to Start Your European Adventure?</h2>
+          <p className="mb-8 text-lg text-muted-foreground">
+            Browse our exclusive deals or get in touch with our travel experts to plan your perfect escape.
+          </p>
+          <div className="flex flex-col justify-center gap-4 sm:flex-row">
+            <Button asChild size="lg" className="bg-primary hover:bg-primary/90">
+              <Link href="/deals">Browse All Deals</Link>
+            </Button>
+            <Button asChild size="lg" variant="outline">
+              <Link href="/contact">Contact Us</Link>
+            </Button>
+          </div>
         </div>
       </section>
     </div>

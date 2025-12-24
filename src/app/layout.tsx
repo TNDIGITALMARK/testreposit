@@ -6,6 +6,8 @@ import { QueryProvider } from "@/components/query-provider";
 import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
+import { Navigation } from "@/components/navigation";
+import { Footer } from "@/components/footer";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -18,8 +20,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Next.js Boilerplate",
-  description: "Production-ready Next.js boilerplate with TypeScript, Tailwind CSS, and Radix UI",
+  title: "Wanderlust Europa - Curated European Travel Experiences",
+  description: "Discover luxury European travel deals with Wanderlust Europa. Curated escapes across Europe's most enchanting destinations including Paris, Rome, Santorini, Barcelona, and more.",
 };
 
 export default function RootLayout({
@@ -43,7 +45,9 @@ export default function RootLayout({
             disableTransitionOnChange
           >
             <TooltipProvider>
-              {children}
+              <Navigation />
+              <main className="min-h-screen">{children}</main>
+              <Footer />
               <Toaster />
               <Sonner />
             </TooltipProvider>
