@@ -36,7 +36,15 @@ import {
   BookOpen,
   HelpCircle,
   ChevronDown,
-  Sparkles
+  Sparkles,
+  Sun,
+  Snowflake,
+  Leaf,
+  Flower2,
+  Download,
+  FileText,
+  Instagram,
+  TrendingUp as Activity
 } from 'lucide-react';
 
 export default function Home() {
@@ -850,6 +858,406 @@ export default function Home() {
                 <span>Offer ends in 14 days</span>
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Seasonal Travel Guide */}
+      <section className="py-20">
+        <div className="container mx-auto px-4">
+          <div className="mb-12 text-center">
+            <h2 className="mb-4 text-4xl font-bold text-foreground">Best Time to Visit Europe</h2>
+            <p className="mx-auto max-w-2xl text-lg text-muted-foreground">
+              Discover the perfect European destination for every season
+            </p>
+          </div>
+
+          <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+            {/* Spring */}
+            <div className="rounded-lg border border-border bg-card p-6 shadow-sm transition-all hover:shadow-lg">
+              <div className="mb-4 flex items-center justify-between">
+                <div className="flex h-12 w-12 items-center justify-center rounded-full bg-pink-100">
+                  <Flower2 className="h-6 w-6 text-pink-600" />
+                </div>
+                <span className="text-sm font-semibold text-muted-foreground">MAR - MAY</span>
+              </div>
+              <h3 className="mb-3 text-2xl font-bold text-foreground">Spring</h3>
+              <p className="mb-4 text-sm text-muted-foreground">
+                Perfect weather, blooming flowers, and fewer crowds. Ideal for city breaks and cultural exploration.
+              </p>
+              <ul className="space-y-2 text-sm text-muted-foreground">
+                <li className="flex items-start gap-2">
+                  <CheckCircle className="h-4 w-4 shrink-0 text-primary mt-0.5" />
+                  <span>Amsterdam tulip season</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <CheckCircle className="h-4 w-4 shrink-0 text-primary mt-0.5" />
+                  <span>Paris gardens in bloom</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <CheckCircle className="h-4 w-4 shrink-0 text-primary mt-0.5" />
+                  <span>Rome without summer heat</span>
+                </li>
+              </ul>
+            </div>
+
+            {/* Summer */}
+            <div className="rounded-lg border border-border bg-card p-6 shadow-sm transition-all hover:shadow-lg">
+              <div className="mb-4 flex items-center justify-between">
+                <div className="flex h-12 w-12 items-center justify-center rounded-full bg-yellow-100">
+                  <Sun className="h-6 w-6 text-yellow-600" />
+                </div>
+                <span className="text-sm font-semibold text-muted-foreground">JUN - AUG</span>
+              </div>
+              <h3 className="mb-3 text-2xl font-bold text-foreground">Summer</h3>
+              <p className="mb-4 text-sm text-muted-foreground">
+                Beach season, festivals, and long sunny days. Best for coastal destinations and outdoor adventures.
+              </p>
+              <ul className="space-y-2 text-sm text-muted-foreground">
+                <li className="flex items-start gap-2">
+                  <CheckCircle className="h-4 w-4 shrink-0 text-primary mt-0.5" />
+                  <span>Greek island hopping</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <CheckCircle className="h-4 w-4 shrink-0 text-primary mt-0.5" />
+                  <span>Mediterranean beaches</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <CheckCircle className="h-4 w-4 shrink-0 text-primary mt-0.5" />
+                  <span>Outdoor music festivals</span>
+                </li>
+              </ul>
+            </div>
+
+            {/* Fall */}
+            <div className="rounded-lg border border-border bg-card p-6 shadow-sm transition-all hover:shadow-lg">
+              <div className="mb-4 flex items-center justify-between">
+                <div className="flex h-12 w-12 items-center justify-center rounded-full bg-orange-100">
+                  <Leaf className="h-6 w-6 text-orange-600" />
+                </div>
+                <span className="text-sm font-semibold text-muted-foreground">SEP - NOV</span>
+              </div>
+              <h3 className="mb-3 text-2xl font-bold text-foreground">Fall</h3>
+              <p className="mb-4 text-sm text-muted-foreground">
+                Harvest season, wine tours, and autumn colors. Great for food and wine experiences.
+              </p>
+              <ul className="space-y-2 text-sm text-muted-foreground">
+                <li className="flex items-start gap-2">
+                  <CheckCircle className="h-4 w-4 shrink-0 text-primary mt-0.5" />
+                  <span>Tuscany wine harvest</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <CheckCircle className="h-4 w-4 shrink-0 text-primary mt-0.5" />
+                  <span>Oktoberfest in Munich</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <CheckCircle className="h-4 w-4 shrink-0 text-primary mt-0.5" />
+                  <span>Lower prices, fewer crowds</span>
+                </li>
+              </ul>
+            </div>
+
+            {/* Winter */}
+            <div className="rounded-lg border border-border bg-card p-6 shadow-sm transition-all hover:shadow-lg">
+              <div className="mb-4 flex items-center justify-between">
+                <div className="flex h-12 w-12 items-center justify-center rounded-full bg-blue-100">
+                  <Snowflake className="h-6 w-6 text-blue-600" />
+                </div>
+                <span className="text-sm font-semibold text-muted-foreground">DEC - FEB</span>
+              </div>
+              <h3 className="mb-3 text-2xl font-bold text-foreground">Winter</h3>
+              <p className="mb-4 text-sm text-muted-foreground">
+                Christmas markets, skiing, and cozy city breaks. Perfect for winter sports and festive atmosphere.
+              </p>
+              <ul className="space-y-2 text-sm text-muted-foreground">
+                <li className="flex items-start gap-2">
+                  <CheckCircle className="h-4 w-4 shrink-0 text-primary mt-0.5" />
+                  <span>Alpine skiing in Switzerland</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <CheckCircle className="h-4 w-4 shrink-0 text-primary mt-0.5" />
+                  <span>Christmas markets in Germany</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <CheckCircle className="h-4 w-4 shrink-0 text-primary mt-0.5" />
+                  <span>Northern Lights in Iceland</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Partner Brands Section */}
+      <section className="bg-muted/30 py-16">
+        <div className="container mx-auto px-4">
+          <div className="mb-10 text-center">
+            <h2 className="mb-3 text-2xl font-bold text-foreground">Our Trusted Partners</h2>
+            <p className="text-muted-foreground">
+              Working with the world's leading airlines, hotels, and travel brands
+            </p>
+          </div>
+
+          <div className="grid grid-cols-2 gap-8 md:grid-cols-4 lg:grid-cols-6">
+            {/* Partner Logos - Using placeholder boxes with brand names */}
+            {[
+              'Lufthansa',
+              'Air France',
+              'Marriott',
+              'Hilton',
+              'Booking.com',
+              'Expedia'
+            ].map((partner) => (
+              <div
+                key={partner}
+                className="flex items-center justify-center rounded-lg border border-border bg-card p-6 transition-all hover:shadow-md"
+              >
+                <span className="text-sm font-semibold text-muted-foreground">{partner}</span>
+              </div>
+            ))}
+          </div>
+
+          <div className="mt-10 text-center">
+            <p className="text-sm text-muted-foreground">
+              + 50 more trusted travel partners worldwide
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Live Booking Activity */}
+      <section className="py-16">
+        <div className="container mx-auto px-4">
+          <div className="mx-auto max-w-4xl rounded-lg border border-primary/20 bg-gradient-to-r from-primary/5 to-secondary/5 p-8">
+            <div className="mb-6 flex items-center gap-3">
+              <div className="flex h-10 w-10 items-center justify-center rounded-full bg-primary/10">
+                <Activity className="h-5 w-5 text-primary" />
+              </div>
+              <h3 className="text-xl font-bold text-foreground">Recent Bookings</h3>
+            </div>
+
+            <div className="space-y-4">
+              {/* Booking 1 */}
+              <div className="flex items-center gap-4 rounded-lg bg-card p-4 shadow-sm">
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-green-100">
+                  <CheckCircle className="h-6 w-6 text-green-600" />
+                </div>
+                <div className="flex-1">
+                  <p className="text-sm font-medium text-foreground">
+                    <span className="font-semibold">Sarah M.</span> from New York just booked{' '}
+                    <span className="font-semibold">Paris Romance Package</span>
+                  </p>
+                  <p className="text-xs text-muted-foreground">2 minutes ago</p>
+                </div>
+              </div>
+
+              {/* Booking 2 */}
+              <div className="flex items-center gap-4 rounded-lg bg-card p-4 shadow-sm">
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-green-100">
+                  <CheckCircle className="h-6 w-6 text-green-600" />
+                </div>
+                <div className="flex-1">
+                  <p className="text-sm font-medium text-foreground">
+                    <span className="font-semibold">Michael T.</span> from London just booked{' '}
+                    <span className="font-semibold">Santorini Sunset Escape</span>
+                  </p>
+                  <p className="text-xs text-muted-foreground">18 minutes ago</p>
+                </div>
+              </div>
+
+              {/* Booking 3 */}
+              <div className="flex items-center gap-4 rounded-lg bg-card p-4 shadow-sm">
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-green-100">
+                  <CheckCircle className="h-6 w-6 text-green-600" />
+                </div>
+                <div className="flex-1">
+                  <p className="text-sm font-medium text-foreground">
+                    <span className="font-semibold">Emma K.</span> from Toronto just booked{' '}
+                    <span className="font-semibold">Barcelona Culture Tour</span>
+                  </p>
+                  <p className="text-xs text-muted-foreground">35 minutes ago</p>
+                </div>
+              </div>
+
+              {/* Booking 4 */}
+              <div className="flex items-center gap-4 rounded-lg bg-card p-4 shadow-sm">
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-green-100">
+                  <CheckCircle className="h-6 w-6 text-green-600" />
+                </div>
+                <div className="flex-1">
+                  <p className="text-sm font-medium text-foreground">
+                    <span className="font-semibold">David L.</span> from Sydney just booked{' '}
+                    <span className="font-semibold">Alpine Adventure Package</span>
+                  </p>
+                  <p className="text-xs text-muted-foreground">1 hour ago</p>
+                </div>
+              </div>
+            </div>
+
+            <div className="mt-6 text-center">
+              <p className="text-sm font-medium text-primary">
+                Join 15,000+ happy travelers who booked with us this year
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Travel Resources */}
+      <section className="bg-muted/30 py-20">
+        <div className="container mx-auto px-4">
+          <div className="mb-12 text-center">
+            <h2 className="mb-4 text-4xl font-bold text-foreground">Free Travel Resources</h2>
+            <p className="mx-auto max-w-2xl text-lg text-muted-foreground">
+              Download our comprehensive guides to help you plan the perfect European trip
+            </p>
+          </div>
+
+          <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+            {/* Resource 1 */}
+            <div className="rounded-lg border border-border bg-card p-6 shadow-sm transition-all hover:shadow-lg">
+              <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-primary/10">
+                <FileText className="h-6 w-6 text-primary" />
+              </div>
+              <h3 className="mb-2 text-xl font-semibold text-foreground">Ultimate Packing List</h3>
+              <p className="mb-4 text-sm text-muted-foreground">
+                Complete checklist for European travel including seasonal variations and climate-specific items.
+              </p>
+              <Button variant="outline" size="sm" className="w-full">
+                <Download className="mr-2 h-4 w-4" />
+                Download PDF
+              </Button>
+            </div>
+
+            {/* Resource 2 */}
+            <div className="rounded-lg border border-border bg-card p-6 shadow-sm transition-all hover:shadow-lg">
+              <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-secondary/10">
+                <FileText className="h-6 w-6 text-secondary" />
+              </div>
+              <h3 className="mb-2 text-xl font-semibold text-foreground">Pre-Trip Checklist</h3>
+              <p className="mb-4 text-sm text-muted-foreground">
+                Essential tasks to complete before your trip: visas, insurance, banking, and more.
+              </p>
+              <Button variant="outline" size="sm" className="w-full">
+                <Download className="mr-2 h-4 w-4" />
+                Download PDF
+              </Button>
+            </div>
+
+            {/* Resource 3 */}
+            <div className="rounded-lg border border-border bg-card p-6 shadow-sm transition-all hover:shadow-lg">
+              <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-accent/10">
+                <FileText className="h-6 w-6 text-accent" />
+              </div>
+              <h3 className="mb-2 text-xl font-semibold text-foreground">Phrase Book Guide</h3>
+              <p className="mb-4 text-sm text-muted-foreground">
+                Essential phrases in French, Italian, Spanish, and German for basic communication.
+              </p>
+              <Button variant="outline" size="sm" className="w-full">
+                <Download className="mr-2 h-4 w-4" />
+                Download PDF
+              </Button>
+            </div>
+
+            {/* Resource 4 */}
+            <div className="rounded-lg border border-border bg-card p-6 shadow-sm transition-all hover:shadow-lg">
+              <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-green-100">
+                <FileText className="h-6 w-6 text-green-600" />
+              </div>
+              <h3 className="mb-2 text-xl font-semibold text-foreground">Budget Planning Guide</h3>
+              <p className="mb-4 text-sm text-muted-foreground">
+                How to budget for your European trip with tips on saving money without sacrificing experiences.
+              </p>
+              <Button variant="outline" size="sm" className="w-full">
+                <Download className="mr-2 h-4 w-4" />
+                Download PDF
+              </Button>
+            </div>
+
+            {/* Resource 5 */}
+            <div className="rounded-lg border border-border bg-card p-6 shadow-sm transition-all hover:shadow-lg">
+              <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-purple-100">
+                <FileText className="h-6 w-6 text-purple-600" />
+              </div>
+              <h3 className="mb-2 text-xl font-semibold text-foreground">Photography Tips</h3>
+              <p className="mb-4 text-sm text-muted-foreground">
+                Capture stunning travel photos with our expert tips for shooting European landmarks and landscapes.
+              </p>
+              <Button variant="outline" size="sm" className="w-full">
+                <Download className="mr-2 h-4 w-4" />
+                Download PDF
+              </Button>
+            </div>
+
+            {/* Resource 6 */}
+            <div className="rounded-lg border border-border bg-card p-6 shadow-sm transition-all hover:shadow-lg">
+              <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-blue-100">
+                <FileText className="h-6 w-6 text-blue-600" />
+              </div>
+              <h3 className="mb-2 text-xl font-semibold text-foreground">Safety & Security Guide</h3>
+              <p className="mb-4 text-sm text-muted-foreground">
+                Stay safe while traveling with tips on avoiding scams, securing valuables, and emergency contacts.
+              </p>
+              <Button variant="outline" size="sm" className="w-full">
+                <Download className="mr-2 h-4 w-4" />
+                Download PDF
+              </Button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Instagram Feed / Social Proof */}
+      <section className="py-20">
+        <div className="container mx-auto px-4">
+          <div className="mb-12 text-center">
+            <div className="mb-4 flex justify-center">
+              <Instagram className="h-10 w-10 text-primary" />
+            </div>
+            <h2 className="mb-4 text-4xl font-bold text-foreground">Share Your Journey</h2>
+            <p className="mx-auto max-w-2xl text-lg text-muted-foreground">
+              Follow us <a href="#" className="font-semibold text-primary hover:underline">@wanderlusteuropa</a> and tag your photos with{' '}
+              <span className="font-semibold text-primary">#WanderlustEuropa</span> to be featured
+            </p>
+          </div>
+
+          <div className="grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-6">
+            {/* Instagram Grid Items - Using gradient placeholders */}
+            {[
+              { from: 'from-primary', to: 'to-secondary', icon: Camera },
+              { from: 'from-secondary', to: 'to-accent', icon: Heart },
+              { from: 'from-accent', to: 'to-primary', icon: MapPin },
+              { from: 'from-pink-500', to: 'to-purple-500', icon: Palmtree },
+              { from: 'from-blue-500', to: 'to-cyan-500', icon: Mountain },
+              { from: 'from-green-500', to: 'to-emerald-500', icon: Castle }
+            ].map((item, index) => (
+              <div
+                key={index}
+                className="group relative aspect-square cursor-pointer overflow-hidden rounded-lg"
+              >
+                <div className={`absolute inset-0 bg-gradient-to-br ${item.from} ${item.to} opacity-80 transition-opacity group-hover:opacity-100`} />
+                <div className="absolute inset-0 flex items-center justify-center">
+                  <item.icon className="h-12 w-12 text-white/70" />
+                </div>
+                <div className="absolute inset-0 flex items-center justify-center bg-black/0 opacity-0 transition-all group-hover:bg-black/20 group-hover:opacity-100">
+                  <div className="flex items-center gap-4 text-white">
+                    <div className="flex items-center gap-1">
+                      <Heart className="h-5 w-5" />
+                      <span className="text-sm font-semibold">{Math.floor(Math.random() * 500) + 100}</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          <div className="mt-10 text-center">
+            <Button asChild size="lg" variant="outline">
+              <a href="#" target="_blank" rel="noopener noreferrer">
+                <Instagram className="mr-2 h-5 w-5" />
+                Follow @wanderlusteuropa
+              </a>
+            </Button>
           </div>
         </div>
       </section>
