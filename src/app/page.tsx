@@ -30,7 +30,13 @@ import {
   Ship,
   Lightbulb,
   Clock,
-  Shield
+  Shield,
+  Award,
+  TrendingUp,
+  BookOpen,
+  HelpCircle,
+  ChevronDown,
+  Sparkles
 } from 'lucide-react';
 
 export default function Home() {
@@ -657,6 +663,298 @@ export default function Home() {
             <Button asChild size="lg" variant="outline">
               <Link href="/contact">
                 Have Questions? Contact Our Travel Experts
+                <ArrowRight className="ml-2 h-5 w-5" />
+              </Link>
+            </Button>
+          </div>
+        </div>
+      </section>
+
+      {/* Trust Badges & Awards Section */}
+      <section className="py-16 bg-gradient-to-r from-primary/10 via-secondary/10 to-accent/10">
+        <div className="container mx-auto px-4">
+          <div className="mb-12 text-center">
+            <h2 className="mb-4 text-3xl font-bold text-foreground">Trusted by Travelers Worldwide</h2>
+            <p className="mx-auto max-w-2xl text-muted-foreground">
+              Award-winning service and industry recognition
+            </p>
+          </div>
+
+          <div className="grid gap-8 md:grid-cols-4">
+            {/* Award 1 */}
+            <div className="flex flex-col items-center text-center">
+              <div className="mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-amber-100">
+                <Award className="h-8 w-8 text-amber-600" />
+              </div>
+              <h3 className="mb-1 font-semibold text-foreground">Best Travel Agency</h3>
+              <p className="text-sm text-muted-foreground">Travel Awards 2024</p>
+            </div>
+
+            {/* Award 2 */}
+            <div className="flex flex-col items-center text-center">
+              <div className="mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-blue-100">
+                <Star className="h-8 w-8 text-blue-600" />
+              </div>
+              <h3 className="mb-1 font-semibold text-foreground">5-Star Rating</h3>
+              <p className="text-sm text-muted-foreground">TrustPilot Excellence</p>
+            </div>
+
+            {/* Award 3 */}
+            <div className="flex flex-col items-center text-center">
+              <div className="mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-green-100">
+                <Shield className="h-8 w-8 text-green-600" />
+              </div>
+              <h3 className="mb-1 font-semibold text-foreground">Secure Booking</h3>
+              <p className="text-sm text-muted-foreground">SSL Certified & Protected</p>
+            </div>
+
+            {/* Award 4 */}
+            <div className="flex flex-col items-center text-center">
+              <div className="mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-purple-100">
+                <TrendingUp className="h-8 w-8 text-purple-600" />
+              </div>
+              <h3 className="mb-1 font-semibold text-foreground">Industry Leader</h3>
+              <p className="text-sm text-muted-foreground">European Travel Experts</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Travel Inspiration Blog Preview */}
+      <section className="py-20">
+        <div className="container mx-auto px-4">
+          <div className="mb-12 text-center">
+            <h2 className="mb-4 text-4xl font-bold text-foreground">Travel Inspiration & Guides</h2>
+            <p className="mx-auto max-w-2xl text-lg text-muted-foreground">
+              Expert tips, destination guides, and insider recommendations for your next European adventure
+            </p>
+          </div>
+
+          <div className="grid gap-8 md:grid-cols-3">
+            {/* Blog Post 1 */}
+            <div className="group overflow-hidden rounded-lg border border-border bg-card shadow-sm transition-all hover:shadow-lg">
+              <div className="aspect-[16/10] relative overflow-hidden bg-muted">
+                <div className="absolute inset-0 bg-gradient-to-br from-primary/20 to-secondary/20" />
+                <div className="absolute inset-0 flex items-center justify-center">
+                  <BookOpen className="h-16 w-16 text-primary/40" />
+                </div>
+              </div>
+              <div className="p-6">
+                <div className="mb-3 flex items-center gap-2 text-xs text-muted-foreground">
+                  <Calendar className="h-3 w-3" />
+                  <span>5 days ago</span>
+                  <span>•</span>
+                  <span>8 min read</span>
+                </div>
+                <h3 className="mb-3 text-xl font-bold text-foreground group-hover:text-primary transition-colors">
+                  10 Hidden Gems in Paris You Must Visit
+                </h3>
+                <p className="mb-4 text-sm text-muted-foreground">
+                  Discover the secret spots and lesser-known attractions that make Paris truly magical beyond the Eiffel Tower.
+                </p>
+                <Link href="#" className="text-sm font-semibold text-primary hover:underline inline-flex items-center gap-1">
+                  Read More
+                  <ArrowRight className="h-4 w-4" />
+                </Link>
+              </div>
+            </div>
+
+            {/* Blog Post 2 */}
+            <div className="group overflow-hidden rounded-lg border border-border bg-card shadow-sm transition-all hover:shadow-lg">
+              <div className="aspect-[16/10] relative overflow-hidden bg-muted">
+                <div className="absolute inset-0 bg-gradient-to-br from-secondary/20 to-accent/20" />
+                <div className="absolute inset-0 flex items-center justify-center">
+                  <Wine className="h-16 w-16 text-secondary/40" />
+                </div>
+              </div>
+              <div className="p-6">
+                <div className="mb-3 flex items-center gap-2 text-xs text-muted-foreground">
+                  <Calendar className="h-3 w-3" />
+                  <span>1 week ago</span>
+                  <span>•</span>
+                  <span>12 min read</span>
+                </div>
+                <h3 className="mb-3 text-xl font-bold text-foreground group-hover:text-primary transition-colors">
+                  A Food Lover's Guide to Tuscany
+                </h3>
+                <p className="mb-4 text-sm text-muted-foreground">
+                  From vineyard tours to cooking classes, explore the culinary delights of Italy's most beloved region.
+                </p>
+                <Link href="#" className="text-sm font-semibold text-primary hover:underline inline-flex items-center gap-1">
+                  Read More
+                  <ArrowRight className="h-4 w-4" />
+                </Link>
+              </div>
+            </div>
+
+            {/* Blog Post 3 */}
+            <div className="group overflow-hidden rounded-lg border border-border bg-card shadow-sm transition-all hover:shadow-lg">
+              <div className="aspect-[16/10] relative overflow-hidden bg-muted">
+                <div className="absolute inset-0 bg-gradient-to-br from-accent/20 to-primary/20" />
+                <div className="absolute inset-0 flex items-center justify-center">
+                  <Palmtree className="h-16 w-16 text-accent/40" />
+                </div>
+              </div>
+              <div className="p-6">
+                <div className="mb-3 flex items-center gap-2 text-xs text-muted-foreground">
+                  <Calendar className="h-3 w-3" />
+                  <span>2 weeks ago</span>
+                  <span>•</span>
+                  <span>10 min read</span>
+                </div>
+                <h3 className="mb-3 text-xl font-bold text-foreground group-hover:text-primary transition-colors">
+                  Greek Island Hopping: Complete Itinerary
+                </h3>
+                <p className="mb-4 text-sm text-muted-foreground">
+                  Plan your perfect Greek island adventure with our comprehensive 14-day itinerary covering the best islands.
+                </p>
+                <Link href="#" className="text-sm font-semibold text-primary hover:underline inline-flex items-center gap-1">
+                  Read More
+                  <ArrowRight className="h-4 w-4" />
+                </Link>
+              </div>
+            </div>
+          </div>
+
+          <div className="mt-10 text-center">
+            <Button asChild size="lg" variant="outline">
+              <Link href="#">
+                View All Travel Guides
+                <ArrowRight className="ml-2 h-5 w-5" />
+              </Link>
+            </Button>
+          </div>
+        </div>
+      </section>
+
+      {/* Special Offers Banner */}
+      <section className="bg-gradient-to-r from-primary via-secondary to-accent py-16">
+        <div className="container mx-auto px-4">
+          <div className="text-center text-primary-foreground">
+            <div className="mb-4 flex justify-center">
+              <Sparkles className="h-12 w-12 animate-pulse" />
+            </div>
+            <h2 className="mb-4 text-3xl font-bold md:text-4xl">Limited Time Offer: Spring Break Special</h2>
+            <p className="mb-6 text-lg opacity-90 md:text-xl">
+              Save up to 30% on selected Mediterranean destinations. Book by March 31st!
+            </p>
+            <div className="flex flex-col items-center justify-center gap-4 sm:flex-row">
+              <Button asChild size="lg" variant="secondary" className="bg-white text-primary hover:bg-white/90">
+                <Link href="/deals">
+                  View Spring Deals
+                  <ArrowRight className="ml-2 h-5 w-5" />
+                </Link>
+              </Button>
+              <div className="flex items-center gap-2 text-sm opacity-90">
+                <Clock className="h-4 w-4" />
+                <span>Offer ends in 14 days</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* FAQ Section */}
+      <section className="py-20 bg-muted/30">
+        <div className="container mx-auto px-4">
+          <div className="mb-12 text-center">
+            <h2 className="mb-4 text-4xl font-bold text-foreground">Frequently Asked Questions</h2>
+            <p className="mx-auto max-w-2xl text-lg text-muted-foreground">
+              Everything you need to know about booking your European adventure
+            </p>
+          </div>
+
+          <div className="mx-auto max-w-3xl space-y-4">
+            {/* FAQ 1 */}
+            <details className="group rounded-lg border border-border bg-card p-6 shadow-sm">
+              <summary className="flex cursor-pointer items-start justify-between gap-4 font-semibold text-foreground">
+                <div className="flex items-start gap-3">
+                  <HelpCircle className="h-5 w-5 shrink-0 text-primary mt-0.5" />
+                  <span>What's included in your travel packages?</span>
+                </div>
+                <ChevronDown className="h-5 w-5 shrink-0 text-muted-foreground transition-transform group-open:rotate-180" />
+              </summary>
+              <div className="mt-4 pl-8 text-sm text-muted-foreground">
+                Our packages typically include flights, accommodation, airport transfers, and selected activities or tours. Some packages also include meals and travel insurance. Each package page has a detailed "What's Included" section so you know exactly what to expect.
+              </div>
+            </details>
+
+            {/* FAQ 2 */}
+            <details className="group rounded-lg border border-border bg-card p-6 shadow-sm">
+              <summary className="flex cursor-pointer items-start justify-between gap-4 font-semibold text-foreground">
+                <div className="flex items-start gap-3">
+                  <HelpCircle className="h-5 w-5 shrink-0 text-primary mt-0.5" />
+                  <span>Can I customize my travel package?</span>
+                </div>
+                <ChevronDown className="h-5 w-5 shrink-0 text-muted-foreground transition-transform group-open:rotate-180" />
+              </summary>
+              <div className="mt-4 pl-8 text-sm text-muted-foreground">
+                Absolutely! While our packages are curated for the best experience, we understand that every traveler is unique. Contact our travel experts to discuss customization options including extending your stay, upgrading accommodations, adding extra activities, or combining multiple destinations.
+              </div>
+            </details>
+
+            {/* FAQ 3 */}
+            <details className="group rounded-lg border border-border bg-card p-6 shadow-sm">
+              <summary className="flex cursor-pointer items-start justify-between gap-4 font-semibold text-foreground">
+                <div className="flex items-start gap-3">
+                  <HelpCircle className="h-5 w-5 shrink-0 text-primary mt-0.5" />
+                  <span>What is your cancellation policy?</span>
+                </div>
+                <ChevronDown className="h-5 w-5 shrink-0 text-muted-foreground transition-transform group-open:rotate-180" />
+              </summary>
+              <div className="mt-4 pl-8 text-sm text-muted-foreground">
+                Cancellation policies vary by package. Generally, cancellations made 30+ days before departure receive a full refund minus a small processing fee. Cancellations within 30 days may incur higher fees. We strongly recommend purchasing travel insurance for maximum flexibility.
+              </div>
+            </details>
+
+            {/* FAQ 4 */}
+            <details className="group rounded-lg border border-border bg-card p-6 shadow-sm">
+              <summary className="flex cursor-pointer items-start justify-between gap-4 font-semibold text-foreground">
+                <div className="flex items-start gap-3">
+                  <HelpCircle className="h-5 w-5 shrink-0 text-primary mt-0.5" />
+                  <span>Do you offer payment plans?</span>
+                </div>
+                <ChevronDown className="h-5 w-5 shrink-0 text-muted-foreground transition-transform group-open:rotate-180" />
+              </summary>
+              <div className="mt-4 pl-8 text-sm text-muted-foreground">
+                Yes! We offer flexible payment plans for bookings made at least 90 days in advance. Pay a deposit to secure your spot and spread the remaining balance over monthly installments. Contact our team to discuss payment plan options for your trip.
+              </div>
+            </details>
+
+            {/* FAQ 5 */}
+            <details className="group rounded-lg border border-border bg-card p-6 shadow-sm">
+              <summary className="flex cursor-pointer items-start justify-between gap-4 font-semibold text-foreground">
+                <div className="flex items-start gap-3">
+                  <HelpCircle className="h-5 w-5 shrink-0 text-primary mt-0.5" />
+                  <span>Are group discounts available?</span>
+                </div>
+                <ChevronDown className="h-5 w-5 shrink-0 text-muted-foreground transition-transform group-open:rotate-180" />
+              </summary>
+              <div className="mt-4 pl-8 text-sm text-muted-foreground">
+                Yes! We offer special rates for groups of 8 or more travelers. Whether it's a family reunion, friends' trip, or corporate retreat, our group travel specialists can create a custom package with discounted rates and special perks.
+              </div>
+            </details>
+
+            {/* FAQ 6 */}
+            <details className="group rounded-lg border border-border bg-card p-6 shadow-sm">
+              <summary className="flex cursor-pointer items-start justify-between gap-4 font-semibold text-foreground">
+                <div className="flex items-start gap-3">
+                  <HelpCircle className="h-5 w-5 shrink-0 text-primary mt-0.5" />
+                  <span>What happens if there's an emergency during my trip?</span>
+                </div>
+                <ChevronDown className="h-5 w-5 shrink-0 text-muted-foreground transition-transform group-open:rotate-180" />
+              </summary>
+              <div className="mt-4 pl-8 text-sm text-muted-foreground">
+                Our 24/7 emergency support team is always available to assist you. We have local partners across Europe ready to help with any situation. You'll receive emergency contact numbers and a dedicated travel concierge app with your travel documents.
+              </div>
+            </details>
+          </div>
+
+          <div className="mt-10 text-center">
+            <p className="mb-4 text-muted-foreground">Still have questions?</p>
+            <Button asChild size="lg" variant="outline">
+              <Link href="/contact">
+                Contact Our Support Team
                 <ArrowRight className="ml-2 h-5 w-5" />
               </Link>
             </Button>
