@@ -43,7 +43,7 @@ export function HeroSection() {
       <div className="container relative mx-auto flex h-full items-center px-4">
         <div className="w-full max-w-4xl text-white">
           <h1 className="mb-4 text-5xl font-bold leading-tight tracking-tight sm:text-6xl lg:text-7xl">
-            Discover Your Next European Adventure
+            Where European Dreams Come to Life
           </h1>
           <p className="mb-10 text-lg sm:text-xl lg:text-2xl text-white/90">
             Curated luxury escapes across Europe&apos;s most enchanting destinations
