@@ -6,17 +6,33 @@
 
 'use client';
 
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { useRouter } from 'next/navigation';
 import { MapPin, Calendar, Users, Search } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
+
+const HERO_IMAGES = [
+  '/images/generated/stunning-aerial-view-santorini.png',
+  '/images/generated/breathtaking-view-amalfi-coast.png',
+  '/images/generated/majestic-view-paris-france.png',
+];
 
 export function HeroSection() {
   const router = useRouter();
   const [destination, setDestination] = useState('');
   const [dates, setDates] = useState('');
   const [travelers, setTravelers] = useState('2');
+  const [currentImageIndex, setCurrentImageIndex] = useState(0);
+
+  // Auto-rotate images every 5 seconds
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setCurrentImageIndex((prevIndex) => (prevIndex + 1) % HERO_IMAGES.length);
+    }, 5000);
+
+    return () => clearInterval(interval);
+  }, []);
 
   const handleSearch = (e: React.FormEvent) => {
     e.preventDefault();
@@ -30,10 +46,10 @@ export function HeroSection() {
 
   return (
     <section data-zylo-id="zylo-a8fd4230f4a2" data-zylo-kind="container" data-zylo-cap="247" className="relative h-[85vh] min-h-[600px] w-full overflow-hidden">
-      {/* Background Image */}
+      {/* Background Image Slideshow */}
       <div data-zylo-id="zylo-8878df982219" data-zylo-kind="container" data-zylo-cap="247"
-        className="absolute inset-0 bg-cover bg-center"
-        style={{ backgroundImage: 'url(/images/generated/hero-positano-sunset.png)' }}
+        className="absolute inset-0 bg-cover bg-center transition-all duration-1000 ease-in-out"
+        style={{ backgroundImage: `url(${HERO_IMAGES[currentImageIndex]})` }}
       >
         {/* Overlay */}
         <div data-zylo-id="zylo-e66d3b76205f" data-zylo-kind="container" data-zylo-cap="247" className="hero-overlay absolute inset-0" />
