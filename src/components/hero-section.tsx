@@ -16,6 +16,7 @@ const HERO_IMAGES = [
   '/images/generated/stunning-aerial-view-santorini.png',
   '/images/generated/breathtaking-view-amalfi-coast.png',
   '/images/generated/majestic-view-paris-france.png',
+  '/images/generated/cinematic-wide-angle-view.png',
 ];
 
 export function HeroSection() {
@@ -46,14 +47,23 @@ export function HeroSection() {
 
   return (
     <section data-zylo-id="zylo-a8fd4230f4a2" data-zylo-kind="container" data-zylo-cap="247" className="relative h-[85vh] min-h-[600px] w-full overflow-hidden">
-      {/* Background Image Slideshow */}
-      <div data-zylo-id="zylo-8878df982219" data-zylo-kind="container" data-zylo-cap="247"
-        className="absolute inset-0 bg-cover bg-center transition-all duration-1000 ease-in-out"
-        style={{ backgroundImage: `url(${HERO_IMAGES[currentImageIndex]})` }}
-      >
-        {/* Overlay */}
-        <div data-zylo-id="zylo-e66d3b76205f" data-zylo-kind="container" data-zylo-cap="247" className="hero-overlay absolute inset-0" />
-      </div>
+      {/* Background Image Slideshow with Crossfade */}
+      {HERO_IMAGES.map((image, index) => (
+        <div
+          key={image}
+          data-zylo-id="zylo-8878df982219"
+          data-zylo-kind="container"
+          data-zylo-cap="247"
+          className="absolute inset-0 bg-cover bg-center transition-opacity duration-[2000ms] ease-in-out"
+          style={{
+            backgroundImage: `url(${image})`,
+            opacity: currentImageIndex === index ? 1 : 0,
+          }}
+        >
+          {/* Overlay */}
+          <div data-zylo-id="zylo-e66d3b76205f" data-zylo-kind="container" data-zylo-cap="247" className="hero-overlay absolute inset-0" />
+        </div>
+      ))}
 
       {/* Content */}
       <div data-zylo-id="zylo-98dd904c34c8" data-zylo-kind="container" data-zylo-cap="247" className="container relative mx-auto flex h-full items-center px-4">
