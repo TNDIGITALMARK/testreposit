@@ -43,7 +43,7 @@ const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
   ({ className, variant, size, asChild = false, ...props }, ref) => {
     const Comp = asChild ? Slot : "button"
     return (
-      <Comp
+      <Comp data-zylo-id="zylo-7e1b151556d6" data-zylo-kind="container" data-zylo-cap="247"
         className={cn(buttonVariants({ variant, size, className }))}
         ref={ref}
         {...props}

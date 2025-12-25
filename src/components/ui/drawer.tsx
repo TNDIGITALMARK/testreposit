@@ -7,7 +7,7 @@ const Drawer = ({
   shouldScaleBackground = true,
   ...props
 }: React.ComponentProps<typeof DrawerPrimitive.Root>) => (
-  <DrawerPrimitive.Root
+  <DrawerPrimitive.Root data-zylo-id="zylo-01e01693b04d" data-zylo-kind="container" data-zylo-cap="247"
     shouldScaleBackground={shouldScaleBackground}
     {...props}
   />
@@ -24,7 +24,7 @@ const DrawerOverlay = React.forwardRef<
   React.ElementRef<typeof DrawerPrimitive.Overlay>,
   React.ComponentPropsWithoutRef<typeof DrawerPrimitive.Overlay>
 >(({ className, ...props }, ref) => (
-  <DrawerPrimitive.Overlay
+  <DrawerPrimitive.Overlay data-zylo-id="zylo-74809e0f6a45" data-zylo-kind="container" data-zylo-cap="247"
     ref={ref}
     className={cn("fixed inset-0 z-50 bg-black/80", className)}
     {...props}
@@ -36,9 +36,9 @@ const DrawerContent = React.forwardRef<
   React.ElementRef<typeof DrawerPrimitive.Content>,
   React.ComponentPropsWithoutRef<typeof DrawerPrimitive.Content>
 >(({ className, children, ...props }, ref) => (
-  <DrawerPortal>
-    <DrawerOverlay />
-    <DrawerPrimitive.Content
+  <DrawerPortal data-zylo-id="zylo-6d04412f3a00" data-zylo-kind="container" data-zylo-cap="247">
+    <DrawerOverlay data-zylo-id="zylo-cadc082a4f1a" data-zylo-kind="container" data-zylo-cap="247" />
+    <DrawerPrimitive.Content data-zylo-id="zylo-bad1196ffdaa" data-zylo-kind="container" data-zylo-cap="247"
       ref={ref}
       className={cn(
         "fixed inset-x-0 bottom-0 z-50 mt-24 flex h-auto flex-col rounded-t-[10px] border bg-background",
@@ -46,7 +46,7 @@ const DrawerContent = React.forwardRef<
       )}
       {...props}
     >
-      <div className="mx-auto mt-4 h-2 w-[100px] rounded-full bg-muted" />
+      <div data-zylo-id="zylo-20c12485f305" data-zylo-kind="container" data-zylo-cap="247" className="mx-auto mt-4 h-2 w-[100px] rounded-full bg-muted" />
       {children}
     </DrawerPrimitive.Content>
   </DrawerPortal>
@@ -57,7 +57,7 @@ const DrawerHeader = ({
   className,
   ...props
 }: React.HTMLAttributes<HTMLDivElement>) => (
-  <div
+  <div data-zylo-id="zylo-d9c511eeae4c" data-zylo-kind="container" data-zylo-cap="247"
     className={cn("grid gap-1.5 p-4 text-center sm:text-left", className)}
     {...props}
   />
@@ -68,7 +68,7 @@ const DrawerFooter = ({
   className,
   ...props
 }: React.HTMLAttributes<HTMLDivElement>) => (
-  <div
+  <div data-zylo-id="zylo-cf22eddceee1" data-zylo-kind="container" data-zylo-cap="247"
     className={cn("mt-auto flex flex-col gap-2 p-4", className)}
     {...props}
   />
@@ -79,7 +79,7 @@ const DrawerTitle = React.forwardRef<
   React.ElementRef<typeof DrawerPrimitive.Title>,
   React.ComponentPropsWithoutRef<typeof DrawerPrimitive.Title>
 >(({ className, ...props }, ref) => (
-  <DrawerPrimitive.Title
+  <DrawerPrimitive.Title data-zylo-id="zylo-7486994a39b1" data-zylo-kind="text" data-zylo-cap="282"
     ref={ref}
     className={cn(
       "text-lg font-semibold leading-none tracking-tight",
@@ -94,7 +94,7 @@ const DrawerDescription = React.forwardRef<
   React.ElementRef<typeof DrawerPrimitive.Description>,
   React.ComponentPropsWithoutRef<typeof DrawerPrimitive.Description>
 >(({ className, ...props }, ref) => (
-  <DrawerPrimitive.Description
+  <DrawerPrimitive.Description data-zylo-id="zylo-8430f9e04f49" data-zylo-kind="text" data-zylo-cap="282"
     ref={ref}
     className={cn("text-sm text-muted-foreground", className)}
     {...props}

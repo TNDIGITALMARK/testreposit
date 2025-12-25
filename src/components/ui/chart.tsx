@@ -46,8 +46,8 @@ const ChartContainer = React.forwardRef<
   const chartId = `chart-${id || uniqueId.replace(/:/g, "")}`
 
   return (
-    <ChartContext.Provider value={{ config }}>
-      <div
+    <ChartContext.Provider data-zylo-id="zylo-02c1e31cda50" data-zylo-kind="container" data-zylo-cap="247" value={{ config }}>
+      <div data-zylo-id="zylo-7e79a8469782" data-zylo-kind="container" data-zylo-cap="247"
         data-chart={chartId}
         ref={ref}
         className={cn(
@@ -56,8 +56,8 @@ const ChartContainer = React.forwardRef<
         )}
         {...props}
       >
-        <ChartStyle id={chartId} config={config} />
-        <RechartsPrimitive.ResponsiveContainer>
+        <ChartStyle data-zylo-id="zylo-600723f5c1c1" data-zylo-kind="container" data-zylo-cap="247" id={chartId} config={config} />
+        <RechartsPrimitive.ResponsiveContainer data-zylo-id="zylo-39e2cfbf87d8" data-zylo-kind="container" data-zylo-cap="247">
           {children}
         </RechartsPrimitive.ResponsiveContainer>
       </div>
@@ -76,7 +76,7 @@ const ChartStyle = ({ id, config }: { id: string; config: ChartConfig }) => {
   }
 
   return (
-    <style
+    <style data-zylo-id="zylo-43fedba420c1" data-zylo-kind="container" data-zylo-cap="247"
       dangerouslySetInnerHTML={{
         __html: Object.entries(THEMES)
           .map(
@@ -155,7 +155,7 @@ const ChartTooltipContent = React.forwardRef<
 
       if (labelFormatter) {
         return (
-          <div className={cn("font-medium", labelClassName)}>
+          <div data-zylo-id="zylo-c3053d9734df" data-zylo-kind="container" data-zylo-cap="247" className={cn("font-medium", labelClassName)}>
             {labelFormatter(value, payload)}
           </div>
         )
@@ -165,7 +165,7 @@ const ChartTooltipContent = React.forwardRef<
         return null
       }
 
-      return <div className={cn("font-medium", labelClassName)}>{value}</div>
+      return <div data-zylo-id="zylo-e8ebd259466e" data-zylo-kind="container" data-zylo-cap="247" className={cn("font-medium", labelClassName)}>{value}</div>
     }, [
       label,
       labelFormatter,
@@ -183,7 +183,7 @@ const ChartTooltipContent = React.forwardRef<
     const nestLabel = payload.length === 1 && indicator !== "dot"
 
     return (
-      <div
+      <div data-zylo-id="zylo-4ccf30613bb7" data-zylo-kind="container" data-zylo-cap="247"
         ref={ref}
         className={cn(
           "grid min-w-[8rem] items-start gap-1.5 rounded-lg border border-border/50 bg-background px-2.5 py-1.5 text-xs shadow-xl",
@@ -191,14 +191,14 @@ const ChartTooltipContent = React.forwardRef<
         )}
       >
         {!nestLabel ? tooltipLabel : null}
-        <div className="grid gap-1.5">
+        <div data-zylo-id="zylo-a6c0660a4014" data-zylo-kind="container" data-zylo-cap="247" className="grid gap-1.5">
           {payload.map((item, index) => {
             const key = `${nameKey || item.name || item.dataKey || "value"}`
             const itemConfig = getPayloadConfigFromPayload(config, item, key)
             const indicatorColor = color || item.payload?.fill || item.color
 
             return (
-              <div
+              <div data-zylo-id="zylo-d7eff8cebe28" data-zylo-kind="container" data-zylo-cap="247"
                 key={item.dataKey}
                 className={cn(
                   "flex w-full flex-wrap items-stretch gap-2 [&>svg]:h-2.5 [&>svg]:w-2.5 [&>svg]:text-muted-foreground",
@@ -210,10 +210,10 @@ const ChartTooltipContent = React.forwardRef<
                 ) : (
                   <>
                     {itemConfig?.icon ? (
-                      <itemConfig.icon />
+                      <itemConfig.icon data-zylo-id="zylo-5954e1746adc" data-zylo-kind="container" data-zylo-cap="247" />
                     ) : (
                       !hideIndicator && (
-                        <div
+                        <div data-zylo-id="zylo-ead63149b7a9" data-zylo-kind="container" data-zylo-cap="247"
                           className={cn(
                             "shrink-0 rounded-[2px] border-[--color-border] bg-[--color-bg]",
                             {
@@ -233,20 +233,20 @@ const ChartTooltipContent = React.forwardRef<
                         />
                       )
                     )}
-                    <div
+                    <div data-zylo-id="zylo-036c2cc7439f" data-zylo-kind="container" data-zylo-cap="247"
                       className={cn(
                         "flex flex-1 justify-between leading-none",
                         nestLabel ? "items-end" : "items-center"
                       )}
                     >
-                      <div className="grid gap-1.5">
+                      <div data-zylo-id="zylo-2ccb3141461c" data-zylo-kind="container" data-zylo-cap="247" className="grid gap-1.5">
                         {nestLabel ? tooltipLabel : null}
-                        <span className="text-muted-foreground">
+                        <span data-zylo-id="zylo-7e2ea340be65" data-zylo-kind="text" data-zylo-cap="282" className="text-muted-foreground">
                           {itemConfig?.label || item.name}
                         </span>
                       </div>
                       {item.value && (
-                        <span className="font-mono font-medium tabular-nums text-foreground">
+                        <span data-zylo-id="zylo-d9e4a0a21c11" data-zylo-kind="text" data-zylo-cap="282" className="font-mono font-medium tabular-nums text-foreground">
                           {item.value.toLocaleString()}
                         </span>
                       )}
@@ -285,7 +285,7 @@ const ChartLegendContent = React.forwardRef<
     }
 
     return (
-      <div
+      <div data-zylo-id="zylo-ad4903776027" data-zylo-kind="container" data-zylo-cap="247"
         ref={ref}
         className={cn(
           "flex items-center justify-center gap-4",
@@ -298,16 +298,16 @@ const ChartLegendContent = React.forwardRef<
           const itemConfig = getPayloadConfigFromPayload(config, item, key)
 
           return (
-            <div
+            <div data-zylo-id="zylo-668e1fbf19a3" data-zylo-kind="container" data-zylo-cap="247"
               key={item.value}
               className={cn(
                 "flex items-center gap-1.5 [&>svg]:h-3 [&>svg]:w-3 [&>svg]:text-muted-foreground"
               )}
             >
               {itemConfig?.icon && !hideIcon ? (
-                <itemConfig.icon />
+                <itemConfig.icon data-zylo-id="zylo-c25db88b382a" data-zylo-kind="container" data-zylo-cap="247" />
               ) : (
-                <div
+                <div data-zylo-id="zylo-a6b4de3154f8" data-zylo-kind="container" data-zylo-cap="247"
                   className="h-2 w-2 shrink-0 rounded-[2px]"
                   style={{
                     backgroundColor: item.color,

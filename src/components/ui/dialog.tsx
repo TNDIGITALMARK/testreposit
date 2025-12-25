@@ -16,7 +16,7 @@ const DialogOverlay = React.forwardRef<
   React.ElementRef<typeof DialogPrimitive.Overlay>,
   React.ComponentPropsWithoutRef<typeof DialogPrimitive.Overlay>
 >(({ className, ...props }, ref) => (
-  <DialogPrimitive.Overlay
+  <DialogPrimitive.Overlay data-zylo-id="zylo-6d0d0791de00" data-zylo-kind="container" data-zylo-cap="247"
     ref={ref}
     className={cn(
       "fixed inset-0 z-50 bg-black/80  data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=open]:fade-in-0",
@@ -31,9 +31,9 @@ const DialogContent = React.forwardRef<
   React.ElementRef<typeof DialogPrimitive.Content>,
   React.ComponentPropsWithoutRef<typeof DialogPrimitive.Content>
 >(({ className, children, ...props }, ref) => (
-  <DialogPortal>
-    <DialogOverlay />
-    <DialogPrimitive.Content
+  <DialogPortal data-zylo-id="zylo-020b8a5ebff4" data-zylo-kind="container" data-zylo-cap="247">
+    <DialogOverlay data-zylo-id="zylo-7dc2516058c5" data-zylo-kind="container" data-zylo-cap="247" />
+    <DialogPrimitive.Content data-zylo-id="zylo-a105f589e8a7" data-zylo-kind="container" data-zylo-cap="247"
       ref={ref}
       className={cn(
         "fixed left-[50%] top-[50%] z-50 grid w-full max-w-lg translate-x-[-50%] translate-y-[-50%] gap-4 border bg-background p-6 shadow-lg duration-200 data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=open]:fade-in-0 data-[state=closed]:zoom-out-95 data-[state=open]:zoom-in-95 data-[state=closed]:slide-out-to-left-1/2 data-[state=closed]:slide-out-to-top-[48%] data-[state=open]:slide-in-from-left-1/2 data-[state=open]:slide-in-from-top-[48%] sm:rounded-lg",
@@ -42,9 +42,9 @@ const DialogContent = React.forwardRef<
       {...props}
     >
       {children}
-      <DialogPrimitive.Close className="absolute right-4 top-4 rounded-sm opacity-70 ring-offset-background transition-opacity hover:opacity-100 focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 disabled:pointer-events-none data-[state=open]:bg-accent data-[state=open]:text-muted-foreground">
-        <X className="h-4 w-4" />
-        <span className="sr-only">Close</span>
+      <DialogPrimitive.Close data-zylo-id="zylo-1ad40257db53" data-zylo-kind="container" data-zylo-cap="247" className="absolute right-4 top-4 rounded-sm opacity-70 ring-offset-background transition-opacity hover:opacity-100 focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 disabled:pointer-events-none data-[state=open]:bg-accent data-[state=open]:text-muted-foreground">
+        <X data-zylo-id="zylo-dc771600dab7" data-zylo-kind="icon" data-zylo-cap="86" className="h-4 w-4" />
+        <span data-zylo-id="zylo-a72ab7efd95b" data-zylo-kind="text" data-zylo-cap="282" className="sr-only">Close</span>
       </DialogPrimitive.Close>
     </DialogPrimitive.Content>
   </DialogPortal>
@@ -55,7 +55,7 @@ const DialogHeader = ({
   className,
   ...props
 }: React.HTMLAttributes<HTMLDivElement>) => (
-  <div
+  <div data-zylo-id="zylo-74e912acde1f" data-zylo-kind="container" data-zylo-cap="247"
     className={cn(
       "flex flex-col space-y-1.5 text-center sm:text-left",
       className
@@ -69,7 +69,7 @@ const DialogFooter = ({
   className,
   ...props
 }: React.HTMLAttributes<HTMLDivElement>) => (
-  <div
+  <div data-zylo-id="zylo-a71ce8c71666" data-zylo-kind="container" data-zylo-cap="247"
     className={cn(
       "flex flex-col-reverse sm:flex-row sm:justify-end sm:space-x-2",
       className
@@ -83,7 +83,7 @@ const DialogTitle = React.forwardRef<
   React.ElementRef<typeof DialogPrimitive.Title>,
   React.ComponentPropsWithoutRef<typeof DialogPrimitive.Title>
 >(({ className, ...props }, ref) => (
-  <DialogPrimitive.Title
+  <DialogPrimitive.Title data-zylo-id="zylo-7677f7871eaf" data-zylo-kind="text" data-zylo-cap="282"
     ref={ref}
     className={cn(
       "text-lg font-semibold leading-none tracking-tight",
@@ -98,7 +98,7 @@ const DialogDescription = React.forwardRef<
   React.ElementRef<typeof DialogPrimitive.Description>,
   React.ComponentPropsWithoutRef<typeof DialogPrimitive.Description>
 >(({ className, ...props }, ref) => (
-  <DialogPrimitive.Description
+  <DialogPrimitive.Description data-zylo-id="zylo-a97e966b12e0" data-zylo-kind="text" data-zylo-cap="282"
     ref={ref}
     className={cn("text-sm text-muted-foreground", className)}
     {...props}

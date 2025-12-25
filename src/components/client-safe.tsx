@@ -12,7 +12,7 @@ export function createClientSafeComponent<P = {}>(
   return dynamic(loader, {
     ssr: false, // Disable server-side rendering
     loading: () => (
-      <div style={{ 
+      <div data-zylo-id="zylo-581affea07b6" data-zylo-kind="container" data-zylo-cap="247" style={{ 
         display: 'flex', 
         alignItems: 'center', 
         justifyContent: 'center', 
@@ -33,7 +33,7 @@ export const BrowserOnlyWrapper = ({ children }: { children: ReactNode }) => {
   
   if (typeof window === 'undefined') {
     return (
-      <div style={{ 
+      <div data-zylo-id="zylo-821fbd429766" data-zylo-kind="container" data-zylo-cap="247" style={{ 
         display: 'flex', 
         alignItems: 'center', 
         justifyContent: 'center', 

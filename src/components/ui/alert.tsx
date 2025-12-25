@@ -23,7 +23,7 @@ const Alert = React.forwardRef<
   HTMLDivElement,
   React.HTMLAttributes<HTMLDivElement> & VariantProps<typeof alertVariants>
 >(({ className, variant, ...props }, ref) => (
-  <div
+  <div data-zylo-id="zylo-d9b5563ec510" data-zylo-kind="container" data-zylo-cap="247"
     ref={ref}
     role="alert"
     className={cn(alertVariants({ variant }), className)}
@@ -36,7 +36,7 @@ const AlertTitle = React.forwardRef<
   HTMLParagraphElement,
   React.HTMLAttributes<HTMLHeadingElement>
 >(({ className, ...props }, ref) => (
-  <h5
+  <h5 data-zylo-id="zylo-f323be73446b" data-zylo-kind="text" data-zylo-cap="282"
     ref={ref}
     className={cn("mb-1 font-medium leading-none tracking-tight", className)}
     {...props}
@@ -48,7 +48,7 @@ const AlertDescription = React.forwardRef<
   HTMLParagraphElement,
   React.HTMLAttributes<HTMLParagraphElement>
 >(({ className, ...props }, ref) => (
-  <div
+  <div data-zylo-id="zylo-9be4540f0d6d" data-zylo-kind="container" data-zylo-cap="247"
     ref={ref}
     className={cn("text-sm [&_p]:leading-relaxed", className)}
     {...props}

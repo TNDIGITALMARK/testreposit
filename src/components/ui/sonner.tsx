@@ -9,7 +9,7 @@ const Toaster = ({ ...props }: ToasterProps) => {
   const { theme = "system" } = useTheme()
 
   return (
-    <Sonner
+    <Sonner data-zylo-id="zylo-f76a2c5b51c7" data-zylo-kind="container" data-zylo-cap="247"
       theme={theme as ToasterProps["theme"]}
       className="toaster group"
       toastOptions={{

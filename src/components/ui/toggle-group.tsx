@@ -17,12 +17,12 @@ const ToggleGroup = React.forwardRef<
   React.ComponentPropsWithoutRef<typeof ToggleGroupPrimitive.Root> &
     VariantProps<typeof toggleVariants>
 >(({ className, variant, size, children, ...props }, ref) => (
-  <ToggleGroupPrimitive.Root
+  <ToggleGroupPrimitive.Root data-zylo-id="zylo-0db35d26bfeb" data-zylo-kind="container" data-zylo-cap="247"
     ref={ref}
     className={cn("flex items-center justify-center gap-1", className)}
     {...props}
   >
-    <ToggleGroupContext.Provider value={{ variant, size }}>
+    <ToggleGroupContext.Provider data-zylo-id="zylo-bfc552d573dc" data-zylo-kind="container" data-zylo-cap="247" value={{ variant, size }}>
       {children}
     </ToggleGroupContext.Provider>
   </ToggleGroupPrimitive.Root>
@@ -38,7 +38,7 @@ const ToggleGroupItem = React.forwardRef<
   const context = React.useContext(ToggleGroupContext)
 
   return (
-    <ToggleGroupPrimitive.Item
+    <ToggleGroupPrimitive.Item data-zylo-id="zylo-470f8154ed74" data-zylo-kind="container" data-zylo-cap="247"
       ref={ref}
       className={cn(
         toggleVariants({

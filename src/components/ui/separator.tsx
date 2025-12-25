@@ -11,7 +11,7 @@ const Separator = React.forwardRef<
     { className, orientation = "horizontal", decorative = true, ...props },
     ref
   ) => (
-    <SeparatorPrimitive.Root
+    <SeparatorPrimitive.Root data-zylo-id="zylo-c7c7a2c0cddd" data-zylo-kind="container" data-zylo-cap="247"
       ref={ref}
       decorative={decorative}
       orientation={orientation}

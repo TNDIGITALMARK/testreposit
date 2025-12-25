@@ -131,9 +131,9 @@ const SidebarProvider = React.forwardRef<
     )
 
     return (
-      <SidebarContext.Provider value={contextValue}>
-        <TooltipProvider delayDuration={0}>
-          <div
+      <SidebarContext.Provider data-zylo-id="zylo-ff4afd451372" data-zylo-kind="container" data-zylo-cap="247" value={contextValue}>
+        <TooltipProvider data-zylo-id="zylo-f58428a8b84a" data-zylo-kind="container" data-zylo-cap="247" delayDuration={0}>
+          <div data-zylo-id="zylo-55e63c42f6c0" data-zylo-kind="container" data-zylo-cap="247"
             style={
               {
                 "--sidebar-width": SIDEBAR_WIDTH,
@@ -180,7 +180,7 @@ const Sidebar = React.forwardRef<
 
     if (collapsible === "none") {
       return (
-        <div
+        <div data-zylo-id="zylo-8b38bbff7d97" data-zylo-kind="container" data-zylo-cap="247"
           className={cn(
             "flex h-full w-[--sidebar-width] flex-col bg-sidebar text-sidebar-foreground",
             className
@@ -195,8 +195,8 @@ const Sidebar = React.forwardRef<
 
     if (isMobile) {
       return (
-        <Sheet open={openMobile} onOpenChange={setOpenMobile} {...props}>
-          <SheetContent
+        <Sheet data-zylo-id="zylo-899bfdb88e1c" data-zylo-kind="container" data-zylo-cap="247" open={openMobile} onOpenChange={setOpenMobile} {...props}>
+          <SheetContent data-zylo-id="zylo-9c1b7cbfcee1" data-zylo-kind="container" data-zylo-cap="247"
             data-sidebar="sidebar"
             data-mobile="true"
             className="w-[--sidebar-width] bg-sidebar p-0 text-sidebar-foreground [&>button]:hidden"
@@ -207,14 +207,14 @@ const Sidebar = React.forwardRef<
             }
             side={side}
           >
-            <div className="flex h-full w-full flex-col">{children}</div>
+            <div data-zylo-id="zylo-6ec21286a675" data-zylo-kind="container" data-zylo-cap="247" className="flex h-full w-full flex-col">{children}</div>
           </SheetContent>
         </Sheet>
       )
     }
 
     return (
-      <div
+      <div data-zylo-id="zylo-dae388d79fc5" data-zylo-kind="container" data-zylo-cap="247"
         ref={ref}
         className="group peer hidden md:block text-sidebar-foreground"
         data-state={state}
@@ -223,7 +223,7 @@ const Sidebar = React.forwardRef<
         data-side={side}
       >
         {/* This is what handles the sidebar gap on desktop */}
-        <div
+        <div data-zylo-id="zylo-226aa5dc43c1" data-zylo-kind="container" data-zylo-cap="247"
           className={cn(
             "duration-200 relative h-svh w-[--sidebar-width] bg-transparent transition-[width] ease-linear",
             "group-data-[collapsible=offcanvas]:w-0",
@@ -233,7 +233,7 @@ const Sidebar = React.forwardRef<
               : "group-data-[collapsible=icon]:w-[--sidebar-width-icon]"
           )}
         />
-        <div
+        <div data-zylo-id="zylo-4df19e8247fd" data-zylo-kind="container" data-zylo-cap="247"
           className={cn(
             "duration-200 fixed inset-y-0 z-10 hidden h-svh w-[--sidebar-width] transition-[left,right,width] ease-linear md:flex",
             side === "left"
@@ -247,7 +247,7 @@ const Sidebar = React.forwardRef<
           )}
           {...props}
         >
-          <div
+          <div data-zylo-id="zylo-999f2eb47657" data-zylo-kind="container" data-zylo-cap="247"
             data-sidebar="sidebar"
             className="flex h-full w-full flex-col bg-sidebar group-data-[variant=floating]:rounded-lg group-data-[variant=floating]:border group-data-[variant=floating]:border-sidebar-border group-data-[variant=floating]:shadow"
           >
@@ -267,7 +267,7 @@ const SidebarTrigger = React.forwardRef<
   const { toggleSidebar } = useSidebar()
 
   return (
-    <Button
+    <Button data-zylo-id="zylo-bfcb9e4a5438" data-zylo-kind="button" data-zylo-cap="126"
       ref={ref}
       data-sidebar="trigger"
       variant="ghost"
@@ -279,8 +279,8 @@ const SidebarTrigger = React.forwardRef<
       }}
       {...props}
     >
-      <PanelLeft />
-      <span className="sr-only">Toggle Sidebar</span>
+      <PanelLeft data-zylo-id="zylo-0c321465b0e5" data-zylo-kind="icon" data-zylo-cap="86" />
+      <span data-zylo-id="zylo-2b813e759bc0" data-zylo-kind="text" data-zylo-cap="282" className="sr-only">Toggle Sidebar</span>
     </Button>
   )
 })
@@ -293,7 +293,7 @@ const SidebarRail = React.forwardRef<
   const { toggleSidebar } = useSidebar()
 
   return (
-    <button
+    <button data-zylo-id="zylo-3f29eeb2e395" data-zylo-kind="button" data-zylo-cap="126"
       ref={ref}
       data-sidebar="rail"
       aria-label="Toggle Sidebar"
@@ -320,7 +320,7 @@ const SidebarInset = React.forwardRef<
   React.ComponentProps<"main">
 >(({ className, ...props }, ref) => {
   return (
-    <main
+    <main data-zylo-id="zylo-cd2f6495f5fc" data-zylo-kind="container" data-zylo-cap="247"
       ref={ref}
       className={cn(
         "relative flex min-h-svh flex-1 flex-col bg-background",
@@ -338,7 +338,7 @@ const SidebarInput = React.forwardRef<
   React.ComponentProps<typeof Input>
 >(({ className, ...props }, ref) => {
   return (
-    <Input
+    <Input data-zylo-id="zylo-bcf8fdec2699" data-zylo-kind="input" data-zylo-cap="63"
       ref={ref}
       data-sidebar="input"
       className={cn(
@@ -356,7 +356,7 @@ const SidebarHeader = React.forwardRef<
   React.ComponentProps<"div">
 >(({ className, ...props }, ref) => {
   return (
-    <div
+    <div data-zylo-id="zylo-57fbb73fdcaa" data-zylo-kind="container" data-zylo-cap="247"
       ref={ref}
       data-sidebar="header"
       className={cn("flex flex-col gap-2 p-2", className)}
@@ -371,7 +371,7 @@ const SidebarFooter = React.forwardRef<
   React.ComponentProps<"div">
 >(({ className, ...props }, ref) => {
   return (
-    <div
+    <div data-zylo-id="zylo-23724e54f336" data-zylo-kind="container" data-zylo-cap="247"
       ref={ref}
       data-sidebar="footer"
       className={cn("flex flex-col gap-2 p-2", className)}
@@ -386,7 +386,7 @@ const SidebarSeparator = React.forwardRef<
   React.ComponentProps<typeof Separator>
 >(({ className, ...props }, ref) => {
   return (
-    <Separator
+    <Separator data-zylo-id="zylo-6cc0973304a5" data-zylo-kind="container" data-zylo-cap="247"
       ref={ref}
       data-sidebar="separator"
       className={cn("mx-2 w-auto bg-sidebar-border", className)}
@@ -401,7 +401,7 @@ const SidebarContent = React.forwardRef<
   React.ComponentProps<"div">
 >(({ className, ...props }, ref) => {
   return (
-    <div
+    <div data-zylo-id="zylo-475b3e266a2c" data-zylo-kind="container" data-zylo-cap="247"
       ref={ref}
       data-sidebar="content"
       className={cn(
@@ -419,7 +419,7 @@ const SidebarGroup = React.forwardRef<
   React.ComponentProps<"div">
 >(({ className, ...props }, ref) => {
   return (
-    <div
+    <div data-zylo-id="zylo-d8688ed17b61" data-zylo-kind="container" data-zylo-cap="247"
       ref={ref}
       data-sidebar="group"
       className={cn("relative flex w-full min-w-0 flex-col p-2", className)}
@@ -436,7 +436,7 @@ const SidebarGroupLabel = React.forwardRef<
   const Comp = asChild ? Slot : "div"
 
   return (
-    <Comp
+    <Comp data-zylo-id="zylo-7805db65969d" data-zylo-kind="container" data-zylo-cap="247"
       ref={ref}
       data-sidebar="group-label"
       className={cn(
@@ -457,7 +457,7 @@ const SidebarGroupAction = React.forwardRef<
   const Comp = asChild ? Slot : "button"
 
   return (
-    <Comp
+    <Comp data-zylo-id="zylo-c19f970278af" data-zylo-kind="container" data-zylo-cap="247"
       ref={ref}
       data-sidebar="group-action"
       className={cn(
@@ -477,7 +477,7 @@ const SidebarGroupContent = React.forwardRef<
   HTMLDivElement,
   React.ComponentProps<"div">
 >(({ className, ...props }, ref) => (
-  <div
+  <div data-zylo-id="zylo-02e19f24334d" data-zylo-kind="container" data-zylo-cap="247"
     ref={ref}
     data-sidebar="group-content"
     className={cn("w-full text-sm", className)}
@@ -490,7 +490,7 @@ const SidebarMenu = React.forwardRef<
   HTMLUListElement,
   React.ComponentProps<"ul">
 >(({ className, ...props }, ref) => (
-  <ul
+  <ul data-zylo-id="zylo-08358b5b79c6" data-zylo-kind="list" data-zylo-cap="59"
     ref={ref}
     data-sidebar="menu"
     className={cn("flex w-full min-w-0 flex-col gap-1", className)}
@@ -503,7 +503,7 @@ const SidebarMenuItem = React.forwardRef<
   HTMLLIElement,
   React.ComponentProps<"li">
 >(({ className, ...props }, ref) => (
-  <li
+  <li data-zylo-id="zylo-2d8dc96ee448" data-zylo-kind="list" data-zylo-cap="59"
     ref={ref}
     data-sidebar="menu-item"
     className={cn("group/menu-item relative", className)}
@@ -558,7 +558,7 @@ const SidebarMenuButton = React.forwardRef<
     const { isMobile, state } = useSidebar()
 
     const button = (
-      <Comp
+      <Comp data-zylo-id="zylo-a50fbec71484" data-zylo-kind="container" data-zylo-cap="247"
         ref={ref}
         data-sidebar="menu-button"
         data-size={size}
@@ -579,9 +579,9 @@ const SidebarMenuButton = React.forwardRef<
     }
 
     return (
-      <Tooltip>
-        <TooltipTrigger asChild>{button}</TooltipTrigger>
-        <TooltipContent
+      <Tooltip data-zylo-id="zylo-77152619da61" data-zylo-kind="container" data-zylo-cap="247">
+        <TooltipTrigger data-zylo-id="zylo-7d3f49e493ac" data-zylo-kind="container" data-zylo-cap="247" asChild>{button}</TooltipTrigger>
+        <TooltipContent data-zylo-id="zylo-2ffb8cc74471" data-zylo-kind="container" data-zylo-cap="247"
           side="right"
           align="center"
           hidden={state !== "collapsed" || isMobile}
@@ -603,7 +603,7 @@ const SidebarMenuAction = React.forwardRef<
   const Comp = asChild ? Slot : "button"
 
   return (
-    <Comp
+    <Comp data-zylo-id="zylo-fb04620e2f91" data-zylo-kind="container" data-zylo-cap="247"
       ref={ref}
       data-sidebar="menu-action"
       className={cn(
@@ -628,7 +628,7 @@ const SidebarMenuBadge = React.forwardRef<
   HTMLDivElement,
   React.ComponentProps<"div">
 >(({ className, ...props }, ref) => (
-  <div
+  <div data-zylo-id="zylo-d6220b6f2f39" data-zylo-kind="container" data-zylo-cap="247"
     ref={ref}
     data-sidebar="menu-badge"
     className={cn(
@@ -657,19 +657,19 @@ const SidebarMenuSkeleton = React.forwardRef<
   }, [])
 
   return (
-    <div
+    <div data-zylo-id="zylo-2e4edd44f7cf" data-zylo-kind="container" data-zylo-cap="247"
       ref={ref}
       data-sidebar="menu-skeleton"
       className={cn("rounded-md h-8 flex gap-2 px-2 items-center", className)}
       {...props}
     >
       {showIcon && (
-        <Skeleton
+        <Skeleton data-zylo-id="zylo-ef976b5e478b" data-zylo-kind="container" data-zylo-cap="247"
           className="size-4 rounded-md"
           data-sidebar="menu-skeleton-icon"
         />
       )}
-      <Skeleton
+      <Skeleton data-zylo-id="zylo-228047a9d484" data-zylo-kind="container" data-zylo-cap="247"
         className="h-4 flex-1 max-w-[--skeleton-width]"
         data-sidebar="menu-skeleton-text"
         style={
@@ -687,7 +687,7 @@ const SidebarMenuSub = React.forwardRef<
   HTMLUListElement,
   React.ComponentProps<"ul">
 >(({ className, ...props }, ref) => (
-  <ul
+  <ul data-zylo-id="zylo-05e8f0cd1870" data-zylo-kind="list" data-zylo-cap="59"
     ref={ref}
     data-sidebar="menu-sub"
     className={cn(
@@ -703,7 +703,7 @@ SidebarMenuSub.displayName = "SidebarMenuSub"
 const SidebarMenuSubItem = React.forwardRef<
   HTMLLIElement,
   React.ComponentProps<"li">
->(({ ...props }, ref) => <li ref={ref} {...props} />)
+>(({ ...props }, ref) => <li data-zylo-id="zylo-357c07f0990b" data-zylo-kind="list" data-zylo-cap="59" ref={ref} {...props} />)
 SidebarMenuSubItem.displayName = "SidebarMenuSubItem"
 
 const SidebarMenuSubButton = React.forwardRef<
@@ -717,7 +717,7 @@ const SidebarMenuSubButton = React.forwardRef<
   const Comp = asChild ? Slot : "a"
 
   return (
-    <Comp
+    <Comp data-zylo-id="zylo-e76d358bd180" data-zylo-kind="container" data-zylo-cap="247"
       ref={ref}
       data-sidebar="menu-sub-button"
       data-size={size}

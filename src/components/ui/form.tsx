@@ -33,8 +33,8 @@ const FormField = <
   ...props
 }: ControllerProps<TFieldValues, TName>) => {
   return (
-    <FormFieldContext.Provider value={{ name: props.name }}>
-      <Controller {...props} />
+    <FormFieldContext.Provider data-zylo-id="zylo-de146211e252" data-zylo-kind="input" data-zylo-cap="63" value={{ name: props.name }}>
+      <Controller data-zylo-id="zylo-9ca500942d70" data-zylo-kind="input" data-zylo-cap="63" {...props} />
     </FormFieldContext.Provider>
   )
 }
@@ -77,8 +77,8 @@ const FormItem = React.forwardRef<
   const id = React.useId()
 
   return (
-    <FormItemContext.Provider value={{ id }}>
-      <div ref={ref} className={cn("space-y-2", className)} {...props} />
+    <FormItemContext.Provider data-zylo-id="zylo-3ea78b827791" data-zylo-kind="container" data-zylo-cap="247" value={{ id }}>
+      <div data-zylo-id="zylo-bc825b41da1f" data-zylo-kind="container" data-zylo-cap="247" ref={ref} className={cn("space-y-2", className)} {...props} />
     </FormItemContext.Provider>
   )
 })
@@ -91,7 +91,7 @@ const FormLabel = React.forwardRef<
   const { error, formItemId } = useFormField()
 
   return (
-    <Label
+    <Label data-zylo-id="zylo-fd349b90f7e1" data-zylo-kind="text" data-zylo-cap="282"
       ref={ref}
       className={cn(error && "text-destructive", className)}
       htmlFor={formItemId}
@@ -108,7 +108,7 @@ const FormControl = React.forwardRef<
   const { error, formItemId, formDescriptionId, formMessageId } = useFormField()
 
   return (
-    <Slot
+    <Slot data-zylo-id="zylo-8a9188189087" data-zylo-kind="container" data-zylo-cap="247"
       ref={ref}
       id={formItemId}
       aria-describedby={
@@ -130,7 +130,7 @@ const FormDescription = React.forwardRef<
   const { formDescriptionId } = useFormField()
 
   return (
-    <p
+    <p data-zylo-id="zylo-9580869a2ca9" data-zylo-kind="text" data-zylo-cap="282"
       ref={ref}
       id={formDescriptionId}
       className={cn("text-sm text-muted-foreground", className)}
@@ -152,7 +152,7 @@ const FormMessage = React.forwardRef<
   }
 
   return (
-    <p
+    <p data-zylo-id="zylo-4bbdb9891f4d" data-zylo-kind="text" data-zylo-cap="282"
       ref={ref}
       id={formMessageId}
       className={cn("text-sm font-medium text-destructive", className)}

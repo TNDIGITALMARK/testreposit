@@ -29,7 +29,7 @@ export interface BadgeProps
 
 function Badge({ className, variant, ...props }: BadgeProps) {
   return (
-    <div className={cn(badgeVariants({ variant }), className)} {...props} />
+    <div data-zylo-id="zylo-0cd648e124aa" data-zylo-kind="container" data-zylo-cap="247" className={cn(badgeVariants({ variant }), className)} {...props} />
   )
 }
 

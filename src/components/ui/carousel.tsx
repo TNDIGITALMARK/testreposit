@@ -119,7 +119,7 @@ const Carousel = React.forwardRef<
     }, [api, onSelect])
 
     return (
-      <CarouselContext.Provider
+      <CarouselContext.Provider data-zylo-id="zylo-d8b4a41663c2" data-zylo-kind="container" data-zylo-cap="247"
         value={{
           carouselRef,
           api: api,
@@ -132,7 +132,7 @@ const Carousel = React.forwardRef<
           canScrollNext,
         }}
       >
-        <div
+        <div data-zylo-id="zylo-8db54a4d2e4a" data-zylo-kind="container" data-zylo-cap="247"
           ref={ref}
           onKeyDownCapture={handleKeyDown}
           className={cn("relative", className)}
@@ -155,8 +155,8 @@ const CarouselContent = React.forwardRef<
   const { carouselRef, orientation } = useCarousel()
 
   return (
-    <div ref={carouselRef} className="overflow-hidden">
-      <div
+    <div data-zylo-id="zylo-3498b5674b65" data-zylo-kind="container" data-zylo-cap="247" ref={carouselRef} className="overflow-hidden">
+      <div data-zylo-id="zylo-065d9332d6d8" data-zylo-kind="container" data-zylo-cap="247"
         ref={ref}
         className={cn(
           "flex",
@@ -177,7 +177,7 @@ const CarouselItem = React.forwardRef<
   const { orientation } = useCarousel()
 
   return (
-    <div
+    <div data-zylo-id="zylo-91cc567f54ea" data-zylo-kind="container" data-zylo-cap="247"
       ref={ref}
       role="group"
       aria-roledescription="slide"
@@ -199,7 +199,7 @@ const CarouselPrevious = React.forwardRef<
   const { orientation, scrollPrev, canScrollPrev } = useCarousel()
 
   return (
-    <Button
+    <Button data-zylo-id="zylo-226d1fd4a041" data-zylo-kind="button" data-zylo-cap="126"
       ref={ref}
       variant={variant}
       size={size}
@@ -214,8 +214,8 @@ const CarouselPrevious = React.forwardRef<
       onClick={scrollPrev}
       {...props}
     >
-      <ArrowLeft className="h-4 w-4" />
-      <span className="sr-only">Previous slide</span>
+      <ArrowLeft data-zylo-id="zylo-e73649ebccec" data-zylo-kind="icon" data-zylo-cap="86" className="h-4 w-4" />
+      <span data-zylo-id="zylo-96296b11d3f2" data-zylo-kind="text" data-zylo-cap="282" className="sr-only">Previous slide</span>
     </Button>
   )
 })
@@ -228,7 +228,7 @@ const CarouselNext = React.forwardRef<
   const { orientation, scrollNext, canScrollNext } = useCarousel()
 
   return (
-    <Button
+    <Button data-zylo-id="zylo-dcf630558fe6" data-zylo-kind="button" data-zylo-cap="126"
       ref={ref}
       variant={variant}
       size={size}
@@ -243,8 +243,8 @@ const CarouselNext = React.forwardRef<
       onClick={scrollNext}
       {...props}
     >
-      <ArrowRight className="h-4 w-4" />
-      <span className="sr-only">Next slide</span>
+      <ArrowRight data-zylo-id="zylo-8ab2722cfcd8" data-zylo-kind="icon" data-zylo-cap="86" className="h-4 w-4" />
+      <span data-zylo-id="zylo-831e690e5416" data-zylo-kind="text" data-zylo-cap="282" className="sr-only">Next slide</span>
     </Button>
   )
 })

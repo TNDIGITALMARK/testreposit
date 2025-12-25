@@ -13,7 +13,7 @@ const TooltipContent = React.forwardRef<
   React.ElementRef<typeof TooltipPrimitive.Content>,
   React.ComponentPropsWithoutRef<typeof TooltipPrimitive.Content>
 >(({ className, sideOffset = 4, ...props }, ref) => (
-  <TooltipPrimitive.Content
+  <TooltipPrimitive.Content data-zylo-id="zylo-89216bb9828c" data-zylo-kind="container" data-zylo-cap="247"
     ref={ref}
     sideOffset={sideOffset}
     className={cn(

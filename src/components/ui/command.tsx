@@ -10,7 +10,7 @@ const Command = React.forwardRef<
   React.ElementRef<typeof CommandPrimitive>,
   React.ComponentPropsWithoutRef<typeof CommandPrimitive>
 >(({ className, ...props }, ref) => (
-  <CommandPrimitive
+  <CommandPrimitive data-zylo-id="zylo-95a9eba168ac" data-zylo-kind="container" data-zylo-cap="247"
     ref={ref}
     className={cn(
       "flex h-full w-full flex-col overflow-hidden rounded-md bg-popover text-popover-foreground",
@@ -25,9 +25,9 @@ type CommandDialogProps = DialogProps
 
 const CommandDialog = ({ children, ...props }: CommandDialogProps) => {
   return (
-    <Dialog {...props}>
-      <DialogContent className="overflow-hidden p-0 shadow-lg">
-        <Command className="[&_[cmdk-group-heading]]:px-2 [&_[cmdk-group-heading]]:font-medium [&_[cmdk-group-heading]]:text-muted-foreground [&_[cmdk-group]:not([hidden])_~[cmdk-group]]:pt-0 [&_[cmdk-group]]:px-2 [&_[cmdk-input-wrapper]_svg]:h-5 [&_[cmdk-input-wrapper]_svg]:w-5 [&_[cmdk-input]]:h-12 [&_[cmdk-item]]:px-2 [&_[cmdk-item]]:py-3 [&_[cmdk-item]_svg]:h-5 [&_[cmdk-item]_svg]:w-5">
+    <Dialog data-zylo-id="zylo-b56ee4b6daca" data-zylo-kind="container" data-zylo-cap="247" {...props}>
+      <DialogContent data-zylo-id="zylo-47cf4e605315" data-zylo-kind="container" data-zylo-cap="247" className="overflow-hidden p-0 shadow-lg">
+        <Command data-zylo-id="zylo-c831054c309a" data-zylo-kind="container" data-zylo-cap="247" className="[&_[cmdk-group-heading]]:px-2 [&_[cmdk-group-heading]]:font-medium [&_[cmdk-group-heading]]:text-muted-foreground [&_[cmdk-group]:not([hidden])_~[cmdk-group]]:pt-0 [&_[cmdk-group]]:px-2 [&_[cmdk-input-wrapper]_svg]:h-5 [&_[cmdk-input-wrapper]_svg]:w-5 [&_[cmdk-input]]:h-12 [&_[cmdk-item]]:px-2 [&_[cmdk-item]]:py-3 [&_[cmdk-item]_svg]:h-5 [&_[cmdk-item]_svg]:w-5">
           {children}
         </Command>
       </DialogContent>
@@ -39,9 +39,9 @@ const CommandInput = React.forwardRef<
   React.ElementRef<typeof CommandPrimitive.Input>,
   React.ComponentPropsWithoutRef<typeof CommandPrimitive.Input>
 >(({ className, ...props }, ref) => (
-  <div className="flex items-center border-b px-3" cmdk-input-wrapper="">
-    <Search className="mr-2 h-4 w-4 shrink-0 opacity-50" />
-    <CommandPrimitive.Input
+  <div data-zylo-id="zylo-7e0ea4c681cd" data-zylo-kind="container" data-zylo-cap="247" className="flex items-center border-b px-3" cmdk-input-wrapper="">
+    <Search data-zylo-id="zylo-2be1528fa0f2" data-zylo-kind="icon" data-zylo-cap="86" className="mr-2 h-4 w-4 shrink-0 opacity-50" />
+    <CommandPrimitive.Input data-zylo-id="zylo-f7d631ffab3b" data-zylo-kind="input" data-zylo-cap="63"
       ref={ref}
       className={cn(
         "flex h-11 w-full rounded-md bg-transparent py-3 text-sm outline-none placeholder:text-muted-foreground disabled:cursor-not-allowed disabled:opacity-50",
@@ -58,7 +58,7 @@ const CommandList = React.forwardRef<
   React.ElementRef<typeof CommandPrimitive.List>,
   React.ComponentPropsWithoutRef<typeof CommandPrimitive.List>
 >(({ className, ...props }, ref) => (
-  <CommandPrimitive.List
+  <CommandPrimitive.List data-zylo-id="zylo-d43358fdf3b7" data-zylo-kind="list" data-zylo-cap="59"
     ref={ref}
     className={cn("max-h-[300px] overflow-y-auto overflow-x-hidden", className)}
     {...props}
@@ -71,7 +71,7 @@ const CommandEmpty = React.forwardRef<
   React.ElementRef<typeof CommandPrimitive.Empty>,
   React.ComponentPropsWithoutRef<typeof CommandPrimitive.Empty>
 >((props, ref) => (
-  <CommandPrimitive.Empty
+  <CommandPrimitive.Empty data-zylo-id="zylo-ccf5d0203afe" data-zylo-kind="container" data-zylo-cap="247"
     ref={ref}
     className="py-6 text-center text-sm"
     {...props}
@@ -84,7 +84,7 @@ const CommandGroup = React.forwardRef<
   React.ElementRef<typeof CommandPrimitive.Group>,
   React.ComponentPropsWithoutRef<typeof CommandPrimitive.Group>
 >(({ className, ...props }, ref) => (
-  <CommandPrimitive.Group
+  <CommandPrimitive.Group data-zylo-id="zylo-67941c172711" data-zylo-kind="container" data-zylo-cap="247"
     ref={ref}
     className={cn(
       "overflow-hidden p-1 text-foreground [&_[cmdk-group-heading]]:px-2 [&_[cmdk-group-heading]]:py-1.5 [&_[cmdk-group-heading]]:text-xs [&_[cmdk-group-heading]]:font-medium [&_[cmdk-group-heading]]:text-muted-foreground",
@@ -100,7 +100,7 @@ const CommandSeparator = React.forwardRef<
   React.ElementRef<typeof CommandPrimitive.Separator>,
   React.ComponentPropsWithoutRef<typeof CommandPrimitive.Separator>
 >(({ className, ...props }, ref) => (
-  <CommandPrimitive.Separator
+  <CommandPrimitive.Separator data-zylo-id="zylo-5458af47e041" data-zylo-kind="container" data-zylo-cap="247"
     ref={ref}
     className={cn("-mx-1 h-px bg-border", className)}
     {...props}
@@ -112,7 +112,7 @@ const CommandItem = React.forwardRef<
   React.ElementRef<typeof CommandPrimitive.Item>,
   React.ComponentPropsWithoutRef<typeof CommandPrimitive.Item>
 >(({ className, ...props }, ref) => (
-  <CommandPrimitive.Item
+  <CommandPrimitive.Item data-zylo-id="zylo-ff1c6281b2f9" data-zylo-kind="container" data-zylo-cap="247"
     ref={ref}
     className={cn(
       "relative flex cursor-default select-none items-center rounded-sm px-2 py-1.5 text-sm outline-none data-[disabled=true]:pointer-events-none data-[selected='true']:bg-accent data-[selected=true]:text-accent-foreground data-[disabled=true]:opacity-50",
@@ -129,7 +129,7 @@ const CommandShortcut = ({
   ...props
 }: React.HTMLAttributes<HTMLSpanElement>) => {
   return (
-    <span
+    <span data-zylo-id="zylo-eadeae30f6eb" data-zylo-kind="text" data-zylo-cap="282"
       className={cn(
         "ml-auto text-xs tracking-widest text-muted-foreground",
         className

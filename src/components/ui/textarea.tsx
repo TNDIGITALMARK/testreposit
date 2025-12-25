@@ -7,7 +7,7 @@ export type TextareaProps = React.TextareaHTMLAttributes<HTMLTextAreaElement>
 const Textarea = React.forwardRef<HTMLTextAreaElement, TextareaProps>(
   ({ className, ...props }, ref) => {
     return (
-      <textarea
+      <textarea data-zylo-id="zylo-ba162610dd7f" data-zylo-kind="input" data-zylo-cap="63"
         className={cn(
           "flex min-h-[80px] w-full rounded-md border border-input bg-background px-3 py-2 text-sm ring-offset-background placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50",
           className

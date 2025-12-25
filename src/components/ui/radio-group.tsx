@@ -9,7 +9,7 @@ const RadioGroup = React.forwardRef<
   React.ComponentPropsWithoutRef<typeof RadioGroupPrimitive.Root>
 >(({ className, ...props }, ref) => {
   return (
-    <RadioGroupPrimitive.Root
+    <RadioGroupPrimitive.Root data-zylo-id="zylo-7d7b6e297f7a" data-zylo-kind="container" data-zylo-cap="247"
       className={cn("grid gap-2", className)}
       {...props}
       ref={ref}
@@ -23,7 +23,7 @@ const RadioGroupItem = React.forwardRef<
   React.ComponentPropsWithoutRef<typeof RadioGroupPrimitive.Item>
 >(({ className, ...props }, ref) => {
   return (
-    <RadioGroupPrimitive.Item
+    <RadioGroupPrimitive.Item data-zylo-id="zylo-42b4864b7d7f" data-zylo-kind="container" data-zylo-cap="247"
       ref={ref}
       className={cn(
         "aspect-square h-4 w-4 rounded-full border border-primary text-primary ring-offset-background focus:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50",
@@ -31,8 +31,8 @@ const RadioGroupItem = React.forwardRef<
       )}
       {...props}
     >
-      <RadioGroupPrimitive.Indicator className="flex items-center justify-center">
-        <Circle className="h-2.5 w-2.5 fill-current text-current" />
+      <RadioGroupPrimitive.Indicator data-zylo-id="zylo-384e30aaf264" data-zylo-kind="container" data-zylo-cap="247" className="flex items-center justify-center">
+        <Circle data-zylo-id="zylo-d46ee335f1bf" data-zylo-kind="icon" data-zylo-cap="86" className="h-2.5 w-2.5 fill-current text-current" />
       </RadioGroupPrimitive.Indicator>
     </RadioGroupPrimitive.Item>
   )

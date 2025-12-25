@@ -33,10 +33,10 @@ const badgeLabels: Record<string, string> = {
 
 export function DealCard({ deal }: DealCardProps) {
   return (
-    <Card className="card-hover group overflow-hidden border-0 shadow-md">
+    <Card data-zylo-id="zylo-eeafd9089264" data-zylo-kind="container" data-zylo-cap="247" className="card-hover group overflow-hidden border-0 shadow-md">
       {/* Image */}
-      <div className="image-zoom-hover relative aspect-[4/3] overflow-hidden">
-        <Image
+      <div data-zylo-id="zylo-c1485e2992c3" data-zylo-kind="container" data-zylo-cap="247" className="image-zoom-hover relative aspect-[4/3] overflow-hidden">
+        <Image data-zylo-id="zylo-98691e824a6d" data-zylo-kind="image" data-zylo-cap="230"
           src={deal.image}
           alt={deal.title}
           fill
@@ -45,7 +45,7 @@ export function DealCard({ deal }: DealCardProps) {
         />
         {/* Badge */}
         {deal.badge && (
-          <div
+          <div data-zylo-id="zylo-3f54f70df1b3" data-zylo-kind="container" data-zylo-cap="247"
             className={`absolute left-4 top-4 rounded-full px-3 py-1 text-xs font-semibold ${badgeStyles[deal.badge]}`}
           >
             {badgeLabels[deal.badge]}
@@ -53,54 +53,54 @@ export function DealCard({ deal }: DealCardProps) {
         )}
       </div>
 
-      <CardContent className="p-6">
+      <CardContent data-zylo-id="zylo-493fed1334b9" data-zylo-kind="container" data-zylo-cap="247" className="p-6">
         {/* Title */}
-        <h3 className="mb-2 text-xl font-semibold text-foreground">{deal.title}</h3>
+        <h3 data-zylo-id="zylo-dfdb7672f46d" data-zylo-kind="text" data-zylo-cap="282" className="mb-2 text-xl font-semibold text-foreground">{deal.title}</h3>
 
         {/* Details */}
-        <div className="mb-4 flex flex-wrap gap-3 text-sm text-muted-foreground">
-          <div className="flex items-center gap-1">
-            <Calendar className="h-4 w-4" />
-            <span>{deal.duration} Days</span>
+        <div data-zylo-id="zylo-08b8992744ae" data-zylo-kind="container" data-zylo-cap="247" className="mb-4 flex flex-wrap gap-3 text-sm text-muted-foreground">
+          <div data-zylo-id="zylo-d7666a598c2e" data-zylo-kind="container" data-zylo-cap="247" className="flex items-center gap-1">
+            <Calendar data-zylo-id="zylo-b5162c408cd9" data-zylo-kind="icon" data-zylo-cap="86" className="h-4 w-4" />
+            <span data-zylo-id="zylo-133ab05d3ceb" data-zylo-kind="text" data-zylo-cap="282">{deal.duration} Days</span>
           </div>
-          <div className="flex items-center gap-1">
-            <Hotel className="h-4 w-4" />
-            <span>{deal.hotel}</span>
+          <div data-zylo-id="zylo-de1d2d75cda8" data-zylo-kind="container" data-zylo-cap="247" className="flex items-center gap-1">
+            <Hotel data-zylo-id="zylo-75e9fae83788" data-zylo-kind="icon" data-zylo-cap="86" className="h-4 w-4" />
+            <span data-zylo-id="zylo-a6cd17704e54" data-zylo-kind="text" data-zylo-cap="282">{deal.hotel}</span>
           </div>
-          <div className="flex items-center gap-1">
+          <div data-zylo-id="zylo-b88d479bc366" data-zylo-kind="container" data-zylo-cap="247" className="flex items-center gap-1">
             {Array.from({ length: deal.hotelRating }).map((_, i) => (
-              <Star key={i} className="h-3 w-3 fill-accent text-accent" />
+              <Star data-zylo-id="zylo-f1e05a7e40bc" data-zylo-kind="icon" data-zylo-cap="86" key={i} className="h-3 w-3 fill-accent text-accent" />
             ))}
           </div>
         </div>
 
         {/* Inclusions */}
-        <div className="mb-4 flex flex-wrap gap-2">
+        <div data-zylo-id="zylo-a70aa21921cc" data-zylo-kind="container" data-zylo-cap="247" className="mb-4 flex flex-wrap gap-2">
           {deal.inclusions.slice(0, 2).map((inclusion, index) => (
-            <span key={index} className="rounded-md bg-muted px-2 py-1 text-xs text-muted-foreground">
+            <span data-zylo-id="zylo-e90a0e150f89" data-zylo-kind="text" data-zylo-cap="282" key={index} className="rounded-md bg-muted px-2 py-1 text-xs text-muted-foreground">
               {inclusion}
             </span>
           ))}
           {deal.inclusions.length > 2 && (
-            <span className="rounded-md bg-muted px-2 py-1 text-xs text-muted-foreground">
+            <span data-zylo-id="zylo-6ee098fd806e" data-zylo-kind="text" data-zylo-cap="282" className="rounded-md bg-muted px-2 py-1 text-xs text-muted-foreground">
               +{deal.inclusions.length - 2} more
             </span>
           )}
         </div>
 
         {/* Price */}
-        <div className="mb-2 flex items-baseline gap-2">
+        <div data-zylo-id="zylo-ba54146a697a" data-zylo-kind="container" data-zylo-cap="247" className="mb-2 flex items-baseline gap-2">
           {deal.originalPrice && (
-            <span className="text-sm text-muted-foreground line-through">€{deal.originalPrice}</span>
+            <span data-zylo-id="zylo-860a0a917d4e" data-zylo-kind="text" data-zylo-cap="282" className="text-sm text-muted-foreground line-through">€{deal.originalPrice}</span>
           )}
-          <span className="text-3xl font-bold text-primary">€{deal.price}</span>
-          <span className="text-sm text-muted-foreground">per person</span>
+          <span data-zylo-id="zylo-18b3e28ce0d2" data-zylo-kind="text" data-zylo-cap="282" className="text-3xl font-bold text-primary">€{deal.price}</span>
+          <span data-zylo-id="zylo-af6f4ef6f928" data-zylo-kind="text" data-zylo-cap="282" className="text-sm text-muted-foreground">per person</span>
         </div>
       </CardContent>
 
-      <CardFooter className="p-6 pt-0">
-        <Button asChild className="w-full bg-secondary hover:bg-secondary/90">
-          <Link href={`/deals/${deal.id}`}>View Deal</Link>
+      <CardFooter data-zylo-id="zylo-18251a92eecd" data-zylo-kind="container" data-zylo-cap="247" className="p-6 pt-0">
+        <Button data-zylo-id="zylo-624140218c12" data-zylo-kind="container" data-zylo-cap="247" asChild className="w-full bg-secondary hover:bg-secondary/90">
+          <Link data-zylo-id="zylo-bd9aad442b26" data-zylo-kind="link" data-zylo-cap="26" href={`/deals/${deal.id}`}>View Deal</Link>
         </Button>
       </CardFooter>
     </Card>

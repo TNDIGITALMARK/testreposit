@@ -8,7 +8,7 @@ const InputOTP = React.forwardRef<
   React.ElementRef<typeof OTPInput>,
   React.ComponentPropsWithoutRef<typeof OTPInput>
 >(({ className, containerClassName, ...props }, ref) => (
-  <OTPInput
+  <OTPInput data-zylo-id="zylo-222126227dbd" data-zylo-kind="input" data-zylo-cap="63"
     ref={ref}
     containerClassName={cn(
       "flex items-center gap-2 has-[:disabled]:opacity-50",
@@ -24,7 +24,7 @@ const InputOTPGroup = React.forwardRef<
   React.ElementRef<"div">,
   React.ComponentPropsWithoutRef<"div">
 >(({ className, ...props }, ref) => (
-  <div ref={ref} className={cn("flex items-center", className)} {...props} />
+  <div data-zylo-id="zylo-e89db40194de" data-zylo-kind="container" data-zylo-cap="247" ref={ref} className={cn("flex items-center", className)} {...props} />
 ))
 InputOTPGroup.displayName = "InputOTPGroup"
 
@@ -36,7 +36,7 @@ const InputOTPSlot = React.forwardRef<
   const { char, hasFakeCaret, isActive } = inputOTPContext.slots[index]
 
   return (
-    <div
+    <div data-zylo-id="zylo-1965e6da860f" data-zylo-kind="container" data-zylo-cap="247"
       ref={ref}
       className={cn(
         "relative flex h-10 w-10 items-center justify-center border-y border-r border-input text-sm transition-all first:rounded-l-md first:border-l last:rounded-r-md",
@@ -47,8 +47,8 @@ const InputOTPSlot = React.forwardRef<
     >
       {char}
       {hasFakeCaret && (
-        <div className="pointer-events-none absolute inset-0 flex items-center justify-center">
-          <div className="h-4 w-px animate-caret-blink bg-foreground duration-1000" />
+        <div data-zylo-id="zylo-86592ca3b7f3" data-zylo-kind="container" data-zylo-cap="247" className="pointer-events-none absolute inset-0 flex items-center justify-center">
+          <div data-zylo-id="zylo-1deef6edf8d9" data-zylo-kind="container" data-zylo-cap="247" className="h-4 w-px animate-caret-blink bg-foreground duration-1000" />
         </div>
       )}
     </div>
@@ -60,8 +60,8 @@ const InputOTPSeparator = React.forwardRef<
   React.ElementRef<"div">,
   React.ComponentPropsWithoutRef<"div">
 >(({ ...props }, ref) => (
-  <div ref={ref} role="separator" {...props}>
-    <Dot />
+  <div data-zylo-id="zylo-ad833223f3f9" data-zylo-kind="container" data-zylo-cap="247" ref={ref} role="separator" {...props}>
+    <Dot data-zylo-id="zylo-245b86c0e17a" data-zylo-kind="icon" data-zylo-cap="86" />
   </div>
 ))
 InputOTPSeparator.displayName = "InputOTPSeparator"

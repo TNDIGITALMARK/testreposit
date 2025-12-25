@@ -14,7 +14,7 @@ function Calendar({
   ...props
 }: CalendarProps) {
   return (
-    <DayPicker
+    <DayPicker data-zylo-id="zylo-b51e6b7245be" data-zylo-kind="container" data-zylo-cap="247"
       showOutsideDays={showOutsideDays}
       className={cn("p-3", className)}
       classNames={{

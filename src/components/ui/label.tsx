@@ -13,7 +13,7 @@ const Label = React.forwardRef<
   React.ComponentPropsWithoutRef<typeof LabelPrimitive.Root> &
     VariantProps<typeof labelVariants>
 >(({ className, ...props }, ref) => (
-  <LabelPrimitive.Root
+  <LabelPrimitive.Root data-zylo-id="zylo-b1fcea878dfc" data-zylo-kind="container" data-zylo-cap="247"
     ref={ref}
     className={cn(labelVariants(), className)}
     {...props}

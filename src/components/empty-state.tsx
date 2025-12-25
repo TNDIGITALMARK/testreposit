@@ -28,24 +28,24 @@ export function EmptyState({
   className,
 }: EmptyStateProps) {
   return (
-    <div
+    <div data-zylo-id="zylo-4118779d4e89" data-zylo-kind="container" data-zylo-cap="247"
       className={cn(
         'flex min-h-[400px] flex-col items-center justify-center rounded-lg border border-dashed p-8 text-center',
         className
       )}
     >
-      <div className="mx-auto flex h-20 w-20 items-center justify-center rounded-full bg-muted">
-        {icon || <FileQuestion className="h-10 w-10 text-muted-foreground" />}
+      <div data-zylo-id="zylo-a6e41f7f1a51" data-zylo-kind="container" data-zylo-cap="247" className="mx-auto flex h-20 w-20 items-center justify-center rounded-full bg-muted">
+        {icon || <FileQuestion data-zylo-id="zylo-9b660481e37e" data-zylo-kind="icon" data-zylo-cap="86" className="h-10 w-10 text-muted-foreground" />}
       </div>
 
-      <h3 className="mt-6 text-lg font-semibold">{title}</h3>
+      <h3 data-zylo-id="zylo-485405af143e" data-zylo-kind="text" data-zylo-cap="282" className="mt-6 text-lg font-semibold">{title}</h3>
 
       {description && (
-        <p className="mt-2 max-w-sm text-sm text-muted-foreground">{description}</p>
+        <p data-zylo-id="zylo-8e035ad1175f" data-zylo-kind="text" data-zylo-cap="282" className="mt-2 max-w-sm text-sm text-muted-foreground">{description}</p>
       )}
 
       {action && (
-        <Button onClick={action.onClick} className="mt-6">
+        <Button data-zylo-id="zylo-dd34472328ee" data-zylo-kind="container" data-zylo-cap="247" onClick={action.onClick} className="mt-6">
           {action.label}
         </Button>
       )}
