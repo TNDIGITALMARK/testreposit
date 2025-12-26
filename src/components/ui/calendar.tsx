@@ -52,7 +52,7 @@ function Calendar({
         ...classNames,
       }}
       components={{
-        Chevron: (props) => props.orientation === 'left' ? <ChevronLeft className="h-4 w-4" /> : <ChevronRight className="h-4 w-4" />,
+        Chevron: (props) => props.orientation === 'left' ? <ChevronLeft data-zylo-id="zylo-a6ed05d29a4f" data-zylo-kind="icon" data-zylo-cap="86" data-zylo-file="src/components/ui/calendar.tsx" data-zylo-loc="55:60-55:95" data-zylo-component="Calendar" className="h-4 w-4" /> : <ChevronRight data-zylo-id="zylo-0422f390862d" data-zylo-kind="icon" data-zylo-cap="86" data-zylo-file="src/components/ui/calendar.tsx" data-zylo-loc="55:98-55:134" data-zylo-component="Calendar" className="h-4 w-4" />,
       }}
       {...props}
     />
