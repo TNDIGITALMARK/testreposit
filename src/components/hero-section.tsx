@@ -68,7 +68,7 @@ export function HeroSection() {
       {/* Content */}
       <div data-zylo-id="zylo-98dd904c34c8" data-zylo-kind="container" data-zylo-cap="247" className="container relative mx-auto flex h-full items-center px-4">
         <div data-zylo-id="zylo-970378573924" data-zylo-kind="container" data-zylo-cap="247" className="w-full max-w-4xl text-white">
-          <h1 data-zylo-id="zylo-3d1aa049142a" data-zylo-kind="text" data-zylo-cap="282" className="mb-4 text-5xl font-bold leading-tight tracking-tight sm:text-6xl lg:text-7xl">
+          <h1 data-zylo-id="zylo-3d1aa049142a" data-zylo-kind="text" data-zylo-cap="282" className="mb-4 text-5xl font-bold leading-tight tracking-tight sm:text-6xl lg:text-7xl !text-white">
             Curated European Journeys
           </h1>
           <p data-zylo-id="zylo-8e0a7ce4a1bd" data-zylo-kind="text" data-zylo-cap="282" className="mb-10 text-lg sm:text-xl lg:text-2xl text-white">
